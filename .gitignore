@@ -17,3 +17,11 @@ backups/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# 本地密钥与凭据（严禁入库）
+.env
+.env.*
+*.key
+*.jks
+*.keystore
+secrets/
