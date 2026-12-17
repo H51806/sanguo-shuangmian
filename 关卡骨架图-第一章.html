@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #14100d; color: #e8ddc9; font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif; padding: 40px 48px 48px; width: 1600px; }
+.hd { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #b03a2e; padding-bottom: 16px; margin-bottom: 26px; }
+.h1 { font-size: 34px; font-weight: 800; letter-spacing: 2px; }
+.h1 span { color: #c9a227; }
+.sub { font-size: 14px; color: #8a7d68; margin-top: 8px; letter-spacing: 1px; }
+.ver { font-size: 13px; color: #8a7d68; text-align: right; line-height: 1.9; }
+.legend { display: flex; gap: 18px; margin-bottom: 22px; font-size: 13px; color: #a89880; align-items: center; }
+.lg { display: flex; align-items: center; gap: 6px; }
+.dot { width: 11px; height: 11px; border-radius: 2px; }
+.section { font-size: 16px; font-weight: 700; color: #c9a227; letter-spacing: 2px; margin: 30px 0 14px; padding-left: 10px; border-left: 4px solid #c9a227; }
+.lane { display: flex; gap: 0; margin-bottom: 14px; background: #1a1512; border: 1px solid #2e2620; border-radius: 4px; overflow: hidden; }
+.lhead { width: 210px; flex: 0 0 210px; padding: 14px 16px; background: #1f1915; border-right: 1px solid #2e2620; }
+.lid { font-size: 13px; color: #b03a2e; font-weight: 700; letter-spacing: 1px; }
+.lnm { font-size: 20px; font-weight: 800; margin: 4px 0 6px; }
+.lrole { display: inline-block; font-size: 11px; padding: 2px 7px; border: 1px solid #4a3f33; border-radius: 3px; color: #c9a227; margin-bottom: 8px; }
+.lth { font-size: 11.5px; color: #8a7d68; line-height: 1.6; margin-bottom: 8px; }
+.lpk { font-size: 12px; color: #a89880; }
+.lpk b { color: #b03a2e; font-size: 15px; }
+.lbody { flex: 1; display: flex; gap: 8px; padding: 10px; }
+.card { flex: 1; min-width: 0; border-left: 4px solid; border-radius: 3px; padding: 9px 10px; }
+.cx { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.tag { font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+.xr { font-size: 10.5px; color: #6f6354; }
+.ct { font-size: 14px; font-weight: 700; margin-bottom: 5px; line-height: 1.35; }
+.ce { font-size: 11.5px; color: #d8a08a; margin-bottom: 4px; line-height: 1.5; }
+.cm { font-size: 11px; color: #9c8f7a; margin-bottom: 4px; line-height: 1.5; }
+.cn { font-size: 11px; color: #7a6f5e; line-height: 1.5; border-top: 1px dashed #3a3129; padding-top: 5px; }
+.dg { display: flex; align-items: center; gap: 0; margin: 6px 0 4px; }
+.dn { flex: 1; background: #1f1915; border: 1px solid #3a3129; border-radius: 4px; padding: 12px 10px; text-align: center; }
+.dn .did { font-size: 12px; color: #b03a2e; font-weight: 700; }
+.dn .dnm { font-size: 15px; font-weight: 700; margin: 3px 0; }
+.dn .dinfo { font-size: 11px; color: #8a7d68; }
+.ar { flex: 0 0 46px; text-align: center; color: #b03a2e; font-size: 20px; }
+.chart { background: #1a1512; border: 1px solid #2e2620; border-radius: 4px; padding: 10px 0 0; }
+.ft { margin-top: 26px; padding-top: 14px; border-top: 1px solid #2e2620; font-size: 11.5px; color: #6f6354; line-height: 1.8; }
+.ft b { color: #a89880; }
+</style></head><body>
+<div class="hd">
+  <div><div class="h1">《三国·无跃》 第一章 <span>黄巾之乱</span> · 关卡骨架图</div>
+  <div class="sub">A 面 6 章之首 ｜ 当章能力：天地倒转 ｜ 3 普通关 + 1 关底 Boss ｜ 内容时长 25–35 分钟</div></div>
+  <div class="ver">v0.6 骨架<br>横屏 · 仅安卓<br>坐标为首轮建议值 ◻</div>
+</div>
+<div class="legend">
+  <div class="lg"><div class="dot" style="background:#c9a227"></div>教学</div>
+  <div class="lg"><div class="dot" style="background:#b03a2e"></div>战斗</div>
+  <div class="lg"><div class="dot" style="background:#4a7c74"></div>平台/能力</div>
+  <div class="lg"><div class="dot" style="background:#c46a2e"></div>精英</div>
+  <div class="lg"><div class="dot" style="background:#a8323c"></div>Boss</div>
+  <div class="lg"><div class="dot" style="background:#6b8e5a"></div>补给/存档</div>
+  <div class="lg"><div class="dot" style="background:#8a6fb0"></div>隐藏/CG</div>
+  <div style="margin-left:auto;color:#6f6354;font-size:12px">单向推进 · 无分支 · 隐藏点用「倒转可到」做轻量支线</div>
+</div>
+
+<div class="section">① 章节推进有向图</div>
+<div class="dg">
+  <div class="dn"><div class="did">1-1</div><div class="dnm">桃园村</div><div class="dinfo">教学关 · 4 区 · 峰值 3</div></div>
+  <div class="ar">→</div>
+  <div class="dn"><div class="did">1-2</div><div class="dnm">黄巾营寨</div><div class="dinfo">能力教学 · 5 区 · 峰值 4</div></div>
+  <div class="ar">→</div>
+  <div class="dn"><div class="did">1-3</div><div class="dnm">巨鹿城道</div><div class="dinfo">混合关 · 4 区 · 峰值 5</div></div>
+  <div class="ar">→</div>
+  <div class="dn" style="border-color:#a8323c"><div class="did">1-Boss</div><div class="dnm">张角祭坛</div><div class="dinfo">关底 · 3 阶段 · 峰值 5</div></div>
+</div>
+
+<div class="section">② 逐关逐屏骨架（x = 屏段推进方向）</div>
+<div class="lane"><div class="lhead"><div class="lid">1-1</div><div class="lnm">桃园村</div><div class="lrole">教学关</div><div class="lth">春日 · 桃花粉+新绿 · 白天</div><div class="lpk">情绪峰值 <b>3</b> / 5</div></div><div class="lbody"><div class="card" style="border-left-color:#c9a227;background:#2a2415"><div class="cx"><span class="tag" style="color:#c9a227">教学</span><span class="xr">0–2 屏</span></div><div class="ct">出生 → 村道</div><div class="ce">—</div><div class="cm">平地 + 矮台阶</div><div class="cn">「左滑移动」「点按=轻击」</div></div><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">2–3 屏</span></div><div class="ct">村口打谷场</div><div class="ce">散兵 ×2（站桩）</div><div class="cm">平地</div><div class="cn">「长按=重击」「轻轻轻重=连段」</div></div><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">3–5 屏</span></div><div class="ct">村道遭遇</div><div class="ce">散兵 ×2 + ×2（两波）</div><div class="cm">一段高台</div><div class="cn">「4 格圆点=连段进度」</div></div><div class="card" style="border-left-color:#8a6fb0;background:#221c2a"><div class="cx"><span class="tag" style="color:#8a6fb0">隐藏</span><span class="xr">5–6 屏</span></div><div class="ct">村尾井边</div><div class="ce">—</div><div class="cm">井（倒转彩蛋·锁定）</div><div class="cn">回访开启，埋 B 面钩子</div></div></div></div><div class="lane"><div class="lhead"><div class="lid">1-2</div><div class="lnm">黄巾营寨</div><div class="lrole">能力教学关</div><div class="lth">黄昏 · 黄土+赤旗 · 火把</div><div class="lpk">情绪峰值 <b>4</b> / 5</div></div><div class="lbody"><div class="card" style="border-left-color:#c9a227;background:#2a2415"><div class="cx"><span class="tag" style="color:#c9a227">教学</span><span class="xr">0–2 屏</span></div><div class="ct">寨外栅栏</div><div class="ce">散兵 ×3</div><div class="cm">低桩</div><div class="cn">习得「天地倒转」CG</div></div><div class="card" style="border-left-color:#4a7c74;background:#172422"><div class="cx"><span class="tag" style="color:#4a7c74">平台</span><span class="xr">2–4 屏</span></div><div class="ct">地刺带</div><div class="ce">—</div><div class="cm">三段地刺 + 天花板栈道</div><div class="cn">教学1「翻转天地过刺」</div></div><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">4–5 屏</span></div><div class="ct">寨门</div><div class="ce">散兵 ×2 + 弓手 ×2（首远程）</div><div class="cm">门楼</div><div class="cn">教学2「倒转踩敌」</div></div><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">5–7 屏</span></div><div class="ct">营寨内</div><div class="ce">散兵 ×3 + 弓手 ×1</div><div class="cm">粮车（顶层隐藏=粮草×50）</div><div class="cn">隐藏点 · 资源钩子</div></div><div class="card" style="border-left-color:#c46a2e;background:#2a1e14"><div class="cx"><span class="tag" style="color:#c46a2e">精英</span><span class="xr">7–8 屏</span></div><div class="ct">校场</div><div class="ce">★ 精英 · 黄巾力士</div><div class="cm">空地</div><div class="cn">冲撞 0.8s 预警 / 震地后硬直 1.5s</div></div></div></div><div class="lane"><div class="lhead"><div class="lid">1-3</div><div class="lnm">巨鹿城道</div><div class="lrole">混合关</div><div class="lth">夜 · 血月（B 面色调预演） · 雾</div><div class="lpk">情绪峰值 <b>5</b> / 5</div></div><div class="lbody"><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">0–2 屏</span></div><div class="ct">城道前段</div><div class="ce">散兵 ×3 + 弓手 ×2</div><div class="cm">断墙</div><div class="cn">—</div></div><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">2–4 屏</span></div><div class="ct">乱葬岗</div><div class="ce">妖术师 ×1 + 散兵 ×3</div><div class="cm">碑石高差</div><div class="cn">妖术师首登场（符咒 buff）</div></div><div class="card" style="border-left-color:#b03a2e;background:#2a1a18"><div class="cx"><span class="tag" style="color:#b03a2e">战斗</span><span class="xr">4–5 屏</span></div><div class="ct">城道后段</div><div class="ce">弓手 ×1 + 妖术师 ×1 + 散兵 ×2</div><div class="cm">房顶连跳（倒转跨越）</div><div class="cn">混编 · 威胁分析峰值</div></div><div class="card" style="border-left-color:#6b8e5a;background:#1c2418"><div class="cx"><span class="tag" style="color:#6b8e5a">补给</span><span class="xr">5–6 屏</span></div><div class="ct">城门前</div><div class="ce">散兵 ×2（弱）</div><div class="cm">平地</div><div class="cn">补给点 + 存档点（心流低谷）</div></div></div></div><div class="lane"><div class="lhead"><div class="lid">1-Boss</div><div class="lnm">张角祭坛</div><div class="lrole">关底 Boss</div><div class="lth">祭坛 · 雷云 · 黄巾如海</div><div class="lpk">情绪峰值 <b>5</b> / 5</div></div><div class="lbody"><div class="card" style="border-left-color:#6b8e5a;background:#1c2418"><div class="cx"><span class="tag" style="color:#6b8e5a">补给</span><span class="xr">入场</span></div><div class="ct">雷击落石封门</div><div class="ce">—</div><div class="cm">祭坛全景</div><div class="cn">开场 CG（压迫感建立）</div></div><div class="card" style="border-left-color:#a8323c;background:#2e1418"><div class="cx"><span class="tag" style="color:#a8323c">BOSS</span><span class="xr">P1</span></div><div class="ct">符剑三连斩</div><div class="ce">Boss 100–70%</div><div class="cm">圆形祭坛 + 两级高台</div><div class="cn">可弹反 / 召唤散兵 ×2</div></div><div class="card" style="border-left-color:#a8323c;background:#2e1418"><div class="cx"><span class="tag" style="color:#a8323c">BOSS</span><span class="xr">P2</span></div><div class="ct">地面冲击波</div><div class="ce">Boss 70–35%</div><div class="cm">雷云压低</div><div class="cn">必须翻天花板躲 → 力竭 2s → 倒转踩头 ×3</div></div><div class="card" style="border-left-color:#a8323c;background:#2e1418"><div class="cx"><span class="tag" style="color:#a8323c">BOSS</span><span class="xr">P3</span></div><div class="ct">狂暴 · 冲击波二连</div><div class="ce">Boss 35–0%</div><div class="cm">电光满屏</div><div class="cn">窗口缩至 1.2s / 胸口气口发光</div></div><div class="card" style="border-left-color:#8a6fb0;background:#221c2a"><div class="cx"><span class="tag" style="color:#8a6fb0">隐藏</span><span class="xr">击破</span></div><div class="ct">按键补刀</div><div class="ce">—</div><div class="cm">时间放缓</div><div class="cn">最后一击归玩家 → IL-1-04</div></div></div></div>
+
+<div class="section">③ 情绪曲线（战斗 + 平台 合并强度 / 0–5）</div>
+<div class="chart">
+<svg width="1180" height="200" viewBox="0 0 1180 200">
+  <polygon points="40,160 40,112 223.33333333333334,88 406.6666666666667,64 590,64 773.3333333333334,40 956.6666666666666,88 1140,40 1140,160" fill="#b03a2e" opacity="0.13"/>
+  <polyline points="40,112 223.33333333333334,88 406.6666666666667,64 590,64 773.3333333333334,40 956.6666666666666,88 1140,40" fill="none" stroke="#b03a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="40" cy="112" r="5" fill="#c9a227"/><text x="40" y="100" fill="#e8ddc9" font-size="13" text-anchor="middle">2</text><text x="40" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">A1</text><circle cx="223.33333333333334" cy="88" r="5" fill="#c9a227"/><text x="223.33333333333334" y="76" fill="#e8ddc9" font-size="13" text-anchor="middle">3</text><text x="223.33333333333334" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">A2</text><circle cx="406.6666666666667" cy="64" r="5" fill="#c9a227"/><text x="406.6666666666667" y="52" fill="#e8ddc9" font-size="13" text-anchor="middle">4</text><text x="406.6666666666667" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">B1</text><circle cx="590" cy="64" r="5" fill="#c9a227"/><text x="590" y="52" fill="#e8ddc9" font-size="13" text-anchor="middle">4</text><text x="590" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">B2</text><circle cx="773.3333333333334" cy="40" r="5" fill="#c9a227"/><text x="773.3333333333334" y="28" fill="#e8ddc9" font-size="13" text-anchor="middle">5</text><text x="773.3333333333334" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">C1</text><circle cx="956.6666666666666" cy="88" r="5" fill="#c9a227"/><text x="956.6666666666666" y="76" fill="#e8ddc9" font-size="13" text-anchor="middle">3</text><text x="956.6666666666666" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">C2</text><circle cx="1140" cy="40" r="5" fill="#c9a227"/><text x="1140" y="28" fill="#e8ddc9" font-size="13" text-anchor="middle">5</text><text x="1140" y="180" fill="#8a7d68" font-size="12" text-anchor="middle">D1</text>
+  <line x1="40" y1="160" x2="1140" y2="160" stroke="#3a3129" stroke-width="1"/>
+</svg>
+</div>
+
+<div class="ft">
+<b>骨架要点</b>：教学动线拆两段——1-1 只教连段，天地倒转挪到 1-2 才给（每关新信息 ≤2 条）｜精英战后必接低强度区（C2 补给点）制造心流低谷｜Boss 门前必有补给 + 存档点｜隐藏点＝能力→资源→小游戏闭环（1-2 粮车顶层 ×50 粮草）｜能力两用途：位移（翻天花板过地刺）+ 攻击（倒转踩头 ×2，对 Boss 破防 ×3）。
+</div>
+</body></html>

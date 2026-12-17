@@ -1,0 +1,19 @@
+# 工具与临时文件
+.dsh-vision-router/
+_thread_summary.txt
+*.tmp
+*.log
+
+# Godot 本地缓存
+.godot/
+**/.godot/
+
+# APK 拆解中间产物（正式报告在根目录，原始 APK 放 releases/）
+apk-analysis/
+
+# 本地回退快照：保留在磁盘，不重复塞入版本库
+backups/
+
+# 系统文件
+.DS_Store
+Thumbs.db
