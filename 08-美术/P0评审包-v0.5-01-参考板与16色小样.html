@@ -1,0 +1,350 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#101216;}
+body{font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;color:#E8E1D0;-webkit-font-smoothing:antialiased;}
+.page{width:1600px;height:1960px;padding:34px 40px 26px;background:#14161A;position:relative;overflow:hidden;}
+.page:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#1b1e23 1px,transparent 1px),linear-gradient(90deg,#1b1e23 1px,transparent 1px);background-size:40px 40px;opacity:.35;pointer-events:none;}
+.page>*{position:relative;}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #C9A66B;padding-bottom:14px;margin-bottom:18px;}
+.eyebrow{font-size:14px;letter-spacing:2px;color:#C9A66B;font-weight:700;margin-bottom:6px;}
+h1{font-family:'SimSun','Songti SC','Noto Serif SC',serif;font-size:46px;line-height:1.05;margin:0 0 8px;letter-spacing:2px;color:#F3EDDD;}
+.sub{font-size:15px;color:#AFA895;letter-spacing:.5px;}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:620px;}
+.chip{font-size:13px;padding:5px 10px;border:1px solid #4a4d52;background:#1D2025;color:#D9D2BF;border-radius:2px;white-space:nowrap;}
+.chip.gold{border-color:#8A733F;color:#E5C98A;}
+.chip.red{border-color:#7A332B;color:#E38B7D;}
+.chip.violet{border-color:#5A4F88;color:#C9BBFF;}
+.sec-title{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;color:#F3EDDD;margin:16px 0 10px;letter-spacing:1px;}
+.sec-title .num{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;background:#C9A66B;color:#17191d;font-size:14px;font-weight:900;}
+.sec-title .note{font-size:13px;font-weight:400;color:#9C9685;margin-left:auto;letter-spacing:0;}
+.card{background:#1C1F24;border:1px solid #34383E;border-radius:3px;}
+.muted{color:#9C9685;}
+.small{font-size:13px;line-height:1.55;}
+svg{display:block}
+.sil *{fill:#0B0C0E!important;stroke:none!important;}
+footer.docfoot{margin-top:14px;border-top:1px solid #34383E;padding-top:9px;display:flex;justify-content:space-between;font-size:12px;color:#827D6E;letter-spacing:.5px;}
+
+    .hero{display:flex;gap:12px;margin-top:4px;}
+    .pill{flex:1;padding:10px 12px;background:#1C1F24;border:1px solid #34383E;}
+    .pill b{display:block;font-size:15px;color:#E9C98B;margin-bottom:3px;}
+    .pill span{font-size:12px;color:#A9A391;line-height:1.45;display:block;}
+    .agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .acard{padding:10px 10px 9px;}
+    .acard svg{border:1px solid #2c3036;background:#171a1e;}
+    .atitle{font-size:15px;font-weight:800;color:#F0E7D2;margin:7px 0 2px;}
+    .atake{font-size:12px;color:#B7B09E;line-height:1.45;}
+    .ause{font-size:12px;color:#C9A66B;line-height:1.45;margin-top:3px;}
+    .orig{font-size:10px;color:#D99284;margin-top:4px;border-top:1px dashed #3a3e44;padding-top:3px;line-height:1.35;}
+    .swgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;}
+    .sw{background:#1C1F24;border:1px solid #34383E;padding:6px;}
+    .sw.signal{border-color:#6d3a30;}
+    .swc{height:58px;position:relative;border:1px solid rgba(255,255,255,.08);}
+    .ptag{position:absolute;right:3px;top:3px;font-size:9px;font-weight:900;letter-spacing:.5px;background:#111;color:#fff;padding:1px 4px;}
+    .swm{font-size:13px;font-weight:700;margin-top:5px;color:#EFE8D6;white-space:nowrap;}
+    .swm b{color:#8E8878;font-weight:400;margin-right:3px;}
+    .hex{font:12px Consolas,monospace;color:#C9A66B;margin:1px 0 2px;}
+    .use{font-size:10.5px;color:#8E8878;line-height:1.35;height:28px;overflow:hidden;}
+    .checks{display:grid;grid-template-columns:340px 1fr;gap:14px;margin-top:10px;}
+    .panel{background:#1C1F24;border:1px solid #34383E;padding:12px;}
+    .ptitle{font-size:14px;font-weight:800;color:#E9C98B;margin-bottom:8px;}
+    .grayrow{display:flex;height:44px;} .gsw{flex:1;filter:grayscale(1);}
+    .minirow{display:flex;height:18px;margin-top:8px;} .msw{flex:1;}
+    .rbar{display:flex;align-items:center;gap:10px;margin-top:8px;}
+    .rbar b{width:92px;font-size:12px;color:#CFC7B5;font-weight:600;}
+    .segs{flex:1;display:flex;height:14px;} .segs span{flex:1;}
+    .sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+    .scard{padding:8px;}
+    .scard svg{border:1px solid #2c3036;}
+    .stitle{font-size:14px;font-weight:800;margin-top:6px;color:#EFE8D6;}
+    .sdesc{font-size:11.5px;color:#A29B89;line-height:1.4;margin-top:2px;}
+    .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+    .tcard{background:#1C1F24;border:1px solid #34383E;padding:7px 9px;}
+    .tname{font-size:13px;font-weight:800;color:#E9C98B;}
+    .tcond{font-size:11px;color:#C2BBAA;line-height:1.4;margin:2px 0;}
+    .tfail{font-size:10.5px;color:#D08B7E;line-height:1.35;}
+    .fbt{margin-top:8px;background:#1A1D22;border-left:3px solid #C0392B;padding:7px 10px;font-size:11.5px;color:#C8C0AE;line-height:1.5;}
+    .fbt b{color:#F0C24B;}
+    .statusbar{margin-bottom:7px;padding:4px 8px;border:1px solid #7A332B;background:#211918;color:#E9A092;font-size:11px;font-weight:700;letter-spacing:.3px;}
+    </style></head><body><div class="page">
+      <div class="top">
+        <div>
+          <div class="eyebrow">三国·无跃 / 第 1 章 DEMO · P0 评审包 v0.5-01</div>
+          <h1>参考板与 16 色小样</h1>
+          <div class="sub">候选方向 v0.5 · 新增盾卒/钩镰手不增色 · 首版 Demo 前不锁最终风格 · 2026-12-17 · 08 美术</div>
+        </div>
+        <div class="chips">
+          <span class="chip gold">Q0 参考试样</span><span class="chip">非最终稿</span>
+          <span class="chip">汉末乱世 · 土黄 + 冷铁</span><span class="chip red">信号色保留</span>
+          <span class="chip violet">lab/pixel05 只读</span><span class="chip red">T1–T6 仅规则 · 未执行/未通过</span>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="pill"><b>写实偏风格化 · 剪影优先</b><span>先定剪影、动作与威胁，再定装饰；同色也能认出职能。</span></div>
+        <div class="pill"><b>哑光物质文化</b><span>土布、粗麻、旧铜、木、纸符、冷铁；低高光，不塑料、不霓虹。</span></div>
+        <div class="pill"><b>文化锚点</b><span>画像石、漆器、陶俑、简牍、汉阙、雷云；公版/开放图源待补台账。</span></div>
+        <div class="pill"><b>双管线</b><span>P 游戏内像素：真像素+人工精修+16 色；I 高清插画：AI 草案+人工精修。</span></div>
+      </div>
+
+      <div class="sec-title"><span class="num">A</span>文化锚点 / 参考板卡 <span class="note">6 张均为原创示意，非外部授权图源，无 URL/条款/快照，不能作授权证据；07 恢复后再补 5–8 张公共领域/开放授权图源台账（当前暂缓）</span></div>
+      <div class="agrid">
+        <div class="acard card">
+          <svg viewBox="0 0 260 140" width="100%" height="128"><rect x="14" y="14" width="232" height="112" fill="#3B322A"/>
+        <rect x="22" y="22" width="216" height="96" fill="none" stroke="#8A5A2B" stroke-width="3"/>
+        <path d="M34 98 H226" stroke="#C9A66B" stroke-width="3"/>
+        <path d="M42 78 Q58 58 76 70 L86 86 L74 96 L46 96 Z" fill="#C9A66B"/>
+        <circle cx="52" cy="94" r="9" fill="#3B322A"/><circle cx="82" cy="94" r="9" fill="#3B322A"/>
+        <rect x="96" y="62" width="40" height="24" fill="#C9A66B"/><circle cx="118" cy="90" r="11" fill="#3B322A"/>
+        <path d="M154 88 L168 64 L178 76 L192 68 L198 88 Z" fill="#C9A66B"/>
+        <path d="M34 38 L58 32 L42 46 L64 50 L34 58 Z" fill="#8A5A2B"/></svg>
+          <div class="atitle">汉画像石 / 画像砖</div>
+          <div class="atake">剪影叙事、横向分栏、凿刻硬边</div>
+          <div class="ause">取：人物/车马/神兽的平面剪影与边框秩序</div>
+          <div class="orig">原创示意 · 非外部图源（无 URL / 条款 / 快照，不能作授权证据）</div>
+        </div>
+        <div class="acard card">
+          <svg viewBox="0 0 260 140" width="100%" height="128"><rect x="14" y="14" width="232" height="112" fill="#241D18"/>
+        <circle cx="130" cy="70" r="46" fill="#151312" stroke="#8A5A2B" stroke-width="5"/>
+        <circle cx="130" cy="70" r="31" fill="none" stroke="#D4693B" stroke-width="3"/>
+        <path d="M104 76 Q118 54 138 66 Q154 74 160 58" fill="none" stroke="#D4693B" stroke-width="4"/>
+        <path d="M110 54 Q128 42 146 48" fill="none" stroke="#C9A66B" stroke-width="3"/>
+        <path d="M100 70 H160" stroke="#8A5A2B" stroke-width="2"/></svg>
+          <div class="atitle">汉漆器</div>
+          <div class="atake">黑地朱绘的克制纹样、云气回旋</div>
+          <div class="ause">取：漆盘/耳杯的圆整边框与云气曲线（不用警示红）</div>
+          <div class="orig">原创示意 · 非外部图源（无 URL / 条款 / 快照，不能作授权证据）</div>
+        </div>
+        <div class="acard card">
+          <svg viewBox="0 0 260 140" width="100%" height="128"><rect x="14" y="14" width="232" height="112" fill="#2B231E"/>
+        <path d="M42 34 L66 34 L72 74 L68 112 L40 112 L36 74 Z" fill="#8A5A2B"/>
+        <path d="M88 40 L114 40 L120 80 L114 112 L86 112 L82 80 Z" fill="#C9A66B"/>
+        <path d="M136 34 L160 34 L166 74 L162 112 L134 112 L130 74 Z" fill="#8A5A2B"/>
+        <path d="M188 42 L208 42 L214 84 L210 112 L184 112 L180 84 Z" fill="#C9A66B"/>
+        <rect x="30" y="112" width="196" height="6" fill="#3B322A"/></svg>
+          <div class="atitle">汉陶俑 / 俑阵</div>
+          <div class="atake">体块概括、站姿秩序、哑光土色</div>
+          <div class="ause">取：肩—腰—摆的块面分层，不做塑料高光</div>
+          <div class="orig">原创示意 · 非外部图源（无 URL / 条款 / 快照，不能作授权证据）</div>
+        </div>
+        <div class="acard card">
+          <svg viewBox="0 0 260 140" width="100%" height="128"><rect x="14" y="14" width="232" height="112" fill="#26231F"/>
+        <g fill="#C9A66B"><rect x="30" y="30" width="12" height="76"/><rect x="48" y="30" width="12" height="76"/><rect x="66" y="34" width="12" height="72"/></g>
+        <g fill="#3B322A"><rect x="34" y="42" width="4" height="2"/><rect x="34" y="52" width="4" height="2"/><rect x="34" y="62" width="4" height="2"/><rect x="52" y="44" width="4" height="2"/><rect x="52" y="56" width="4" height="2"/></g>
+        <rect x="102" y="26" width="30" height="86" fill="#E8E1D0"/>
+        <path d="M110 42 L124 42 L117 56 L124 70 L110 84" fill="none" stroke="#8A5A2B" stroke-width="4"/>
+        <path d="M154 24 L176 32 L172 90 L150 96 L146 52 Z" fill="#C79A3B"/>
+        <path d="M194 26 L214 34 L210 100 L190 96 Z" fill="#C79A3B"/>
+        <path d="M158 46 L168 84" stroke="#8A5A2B" stroke-width="3"/></svg>
+          <div class="atitle">简牍 / 符纸 / 经幡</div>
+          <div class="atake">竖向条列、纸感亮面、黄巾符号</div>
+          <div class="ause">取：简牍条目感；符纸米白作小面积亮点；文字全部引擎内排版</div>
+          <div class="orig">原创示意 · 非外部图源（无 URL / 条款 / 快照，不能作授权证据）</div>
+        </div>
+        <div class="acard card">
+          <svg viewBox="0 0 260 140" width="100%" height="128"><rect x="14" y="14" width="232" height="112" fill="#1C2228"/>
+        <rect x="20" y="86" width="220" height="36" fill="#23282E"/>
+        <rect x="36" y="52" width="48" height="64" fill="#5B6670"/>
+        <rect x="44" y="40" width="32" height="14" fill="#8C8F8A"/>
+        <rect x="156" y="52" width="48" height="64" fill="#5B6670"/>
+        <rect x="164" y="40" width="32" height="14" fill="#8C8F8A"/>
+        <rect x="84" y="64" width="72" height="54" fill="#8C8F8A"/>
+        <path d="M104 118 L104 86 Q120 66 136 86 L136 118 Z" fill="#23282E"/>
+        <rect x="112" y="100" width="16" height="18" fill="#D4693B"/>
+        <rect x="20" y="72" width="220" height="4" fill="#5B6670"/></svg>
+          <div class="atitle">汉阙 / 夯土城垣</div>
+          <div class="atake">横平竖直的城道骨格、层叠门洞</div>
+          <div class="ause">取：冷铁灰—石青灰—铁黑的三层明度；城门暖光只在 C2</div>
+          <div class="orig">原创示意 · 非外部图源（无 URL / 条款 / 快照，不能作授权证据）</div>
+        </div>
+        <div class="acard card">
+          <svg viewBox="0 0 260 140" width="100%" height="128"><rect x="14" y="14" width="232" height="112" fill="#1B2233"/>
+        <path d="M14 44 Q50 28 86 44 Q122 30 158 46 Q196 30 246 46 L246 78 Q200 66 160 78 Q120 64 80 78 Q48 64 14 78 Z" fill="#2A2340"/>
+        <path d="M126 34 L112 64 L128 62 L116 98 L148 56 L132 58 L142 34 Z" fill="#B9A7FF"/>
+        <rect x="42" y="96" width="176" height="30" fill="#3B322A"/>
+        <rect x="66" y="84" width="128" height="12" fill="#C9A66B"/>
+        <path d="M84 96 L92 78 L100 96 Z" fill="#D4693B"/>
+        <path d="M142 96 L150 78 L158 96 Z" fill="#D4693B"/>
+        <rect x="30" y="106" width="200" height="4" fill="#5B6670"/></svg>
+          <div class="atitle">雷暴 / 祭坛火</div>
+          <div class="atake">深靛夜蓝压暗、雷紫白短促点线</div>
+          <div class="ause">取：雷只作瞬时小面积；火用低饱和橙 #D4693B；不铺霓虹</div>
+          <div class="orig">原创示意 · 非外部图源（无 URL / 条款 / 快照，不能作授权证据）</div>
+        </div></div>
+
+      <div class="sec-title"><span class="num">B</span>16 色游戏母板（候选） <span class="note">14 环境/角色色 + 2 保留信号色；不足先换槽，仍不足按拟 R-027 回退 18 色（必要时经 01 批准最高 20 色），不得私加色</span></div>
+      <div class="statusbar" style="border-color:#8A733F;background:#221F19;color:#E5C98A;">v0.5 增量说明：盾卒、钩镰手仅复用本 16 色与信号色纪律，不新增色槽；T1–T6 仍是规则、未执行/未通过；场景几何未冻结，本包只出角色与 VFX 候选。</div><div class="swgrid">
+        <div class="sw">
+          <div class="swc" style="background:#6B6B4A"></div>
+          <div class="swm"><b>01</b> 苔绿/脏绿</div>
+          <div class="hex">#6B6B4A</div>
+          <div class="use">A 段苔绿、B 段脏绿共用</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#C9A66B"></div>
+          <div class="swm"><b>02</b> 土黄/旧金</div>
+          <div class="hex">#C9A66B</div>
+          <div class="use">A 段土黄、D 段旧金共用</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#3B322A"></div>
+          <div class="swm"><b>03</b> 炭褐</div>
+          <div class="hex">#3B322A</div>
+          <div class="use">暖色暗部、木石轮廓</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#E8B4A0"></div>
+          <div class="swm"><b>04</b> 桃粉</div>
+          <div class="hex">#E8B4A0</div>
+          <div class="use">桃园村焦点，少量集中</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#C79A3B"></div>
+          <div class="swm"><b>05</b> 黄巾土黄</div>
+          <div class="hex">#C79A3B</div>
+          <div class="use">黄巾标识；不作机会金</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#8A5A2B"></div>
+          <div class="swm"><b>06</b> 赭石</div>
+          <div class="hex">#8A5A2B</div>
+          <div class="use">营寨木土、旗帜暗面</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#E8E1D0"></div>
+          <div class="swm"><b>07</b> 符纸米白</div>
+          <div class="hex">#E8E1D0</div>
+          <div class="use">符纸、浅色织物、受光面</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#5B6670"></div>
+          <div class="swm"><b>08</b> 冷铁灰</div>
+          <div class="hex">#5B6670</div>
+          <div class="use">城道金属、远处霾层</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#8C8F8A"></div>
+          <div class="swm"><b>09</b> 石青灰</div>
+          <div class="hex">#8C8F8A</div>
+          <div class="use">城道石材中间调</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#23282E"></div>
+          <div class="swm"><b>10</b> 铁黑</div>
+          <div class="hex">#23282E</div>
+          <div class="use">冷色最暗部、冷铁轮廓</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#D4693B"></div>
+          <div class="swm"><b>11</b> 低饱和残阳橙</div>
+          <div class="hex">#D4693B</div>
+          <div class="use">残阳、火、城门暖光</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#2A2340"></div>
+          <div class="swm"><b>12</b> 深靛</div>
+          <div class="hex">#2A2340</div>
+          <div class="use">祭坛主体暗面</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#1B2233"></div>
+          <div class="swm"><b>13</b> 夜蓝</div>
+          <div class="hex">#1B2233</div>
+          <div class="use">雷暴夜空、最暗环境</div>
+        </div>
+        <div class="sw">
+          <div class="swc" style="background:#B9A7FF"></div>
+          <div class="swm"><b>14</b> 雷紫白</div>
+          <div class="hex">#B9A7FF</div>
+          <div class="use">雷闪、雷符边缘；瞬时小面积</div>
+        </div>
+        <div class="sw signal">
+          <div class="swc" style="background:#C0392B"><span class="ptag">SIGNAL</span></div>
+          <div class="swm"><b>15</b> 警示红</div>
+          <div class="hex">#C0392B</div>
+          <div class="use">信号色：红条/红圈/致命预警</div>
+        </div>
+        <div class="sw signal">
+          <div class="swc" style="background:#F0C24B"><span class="ptag">SIGNAL</span></div>
+          <div class="swm"><b>16</b> 机会金</div>
+          <div class="hex">#F0C24B</div>
+          <div class="use">信号色：破防/闪金/可交互提示</div>
+        </div></div>
+
+      <div class="checks">
+        <div class="panel">
+          <div class="ptitle">T3 / T4 示意检查条（仅示意，不是测试结果）</div>
+          <div class="grayrow"><div class="gsw" style="background:#6B6B4A" title="#6B6B4A"></div><div class="gsw" style="background:#C9A66B" title="#C9A66B"></div><div class="gsw" style="background:#3B322A" title="#3B322A"></div><div class="gsw" style="background:#E8B4A0" title="#E8B4A0"></div><div class="gsw" style="background:#C79A3B" title="#C79A3B"></div><div class="gsw" style="background:#8A5A2B" title="#8A5A2B"></div><div class="gsw" style="background:#E8E1D0" title="#E8E1D0"></div><div class="gsw" style="background:#5B6670" title="#5B6670"></div><div class="gsw" style="background:#8C8F8A" title="#8C8F8A"></div><div class="gsw" style="background:#23282E" title="#23282E"></div><div class="gsw" style="background:#D4693B" title="#D4693B"></div><div class="gsw" style="background:#2A2340" title="#2A2340"></div><div class="gsw" style="background:#1B2233" title="#1B2233"></div><div class="gsw" style="background:#B9A7FF" title="#B9A7FF"></div><div class="gsw" style="background:#C0392B" title="#C0392B"></div><div class="gsw" style="background:#F0C24B" title="#F0C24B"></div></div>
+          <div class="minirow"><div class="msw" style="background:#6B6B4A"></div><div class="msw" style="background:#C9A66B"></div><div class="msw" style="background:#3B322A"></div><div class="msw" style="background:#E8B4A0"></div><div class="msw" style="background:#C79A3B"></div><div class="msw" style="background:#8A5A2B"></div><div class="msw" style="background:#E8E1D0"></div><div class="msw" style="background:#5B6670"></div><div class="msw" style="background:#8C8F8A"></div><div class="msw" style="background:#23282E"></div><div class="msw" style="background:#D4693B"></div><div class="msw" style="background:#2A2340"></div><div class="msw" style="background:#1B2233"></div><div class="msw" style="background:#B9A7FF"></div><div class="msw" style="background:#C0392B"></div><div class="msw" style="background:#F0C24B"></div></div>
+          <div class="small muted" style="margin-top:9px">上：16 色转灰度后的明度分离；下：25% 缩略。角色主色不得与所在区段背景糊成一层。</div>
+          <div class="ptitle" style="margin-top:12px">区域色域配比（候选）</div>
+          <div class="rbar"><b>A 桃园村</b><div class="segs"><span style="background:#E8B4A0"></span><span style="background:#C9A66B"></span><span style="background:#6B6B4A"></span><span style="background:#8A5A2B"></span><span style="background:#3B322A"></span></div></div><div class="rbar"><b>B 黄巾营寨</b><div class="segs"><span style="background:#E8E1D0"></span><span style="background:#C79A3B"></span><span style="background:#C9A66B"></span><span style="background:#8A5A2B"></span><span style="background:#6B6B4A"></span><span style="background:#3B322A"></span></div></div><div class="rbar"><b>C 巨鹿城道</b><div class="segs"><span style="background:#8C8F8A"></span><span style="background:#5B6670"></span><span style="background:#D4693B"></span><span style="background:#3B322A"></span><span style="background:#23282E"></span></div></div><div class="rbar"><b>D 张角祭坛</b><div class="segs"><span style="background:#C9A66B"></span><span style="background:#B9A7FF"></span><span style="background:#D4693B"></span><span style="background:#2A2340"></span><span style="background:#1B2233"></span><span style="background:#23282E"></span></div></div>
+        </div>
+        <div class="panel">
+          <div class="ptitle">T1–T6 规则（未执行 / 未通过）与失败回退</div>
+          <div class="statusbar">当前状态：T1–T6 仅是测试规则，尚未执行、未通过；T6 必须等首版 Demo 工程内截图，本轮不跑测试/真机。</div>
+          <div class="tgrid"><div class="tcard"><div class="tname">T1 色值完整性 · 未执行</div><div class="tcond">规则：不透明像素 100% 在 16 色内；半透明 0；无抗锯齿溢色</div><div class="tfail">失败 → 未通过 → 重涂；改不动退回占位</div></div><div class="tcard"><div class="tname">T2 信号色独占 · 未执行</div><div class="tcond">规则：场景/角色/普通 VFX 红金像素 = 0；红金只作红条/红圈/致命预警/破防/闪金/可交互提示</div><div class="tfail">失败 → 未通过 → 改低饱和橙；语义不清加形状双编码</div></div><div class="tcard"><div class="tname">T3 灰度盲读 · 未执行</div><div class="tcond">规则：灰度后至少 3 个明度带；5 角色去色蒙版隐藏标签盲读，两位复核人均 5/5 才 PASS</div><div class="tfail">失败 → 认错 → 重画剪影重测；仍不过冻结退占位</div></div><div class="tcard"><div class="tname">T4 25% 与红绿色弱 · 未执行</div><div class="tcond">规则：同一黑白蒙版面积平均缩到 25% + 50% 阈值二值图盲读；红绿色弱模拟下红/橙/金靠 ≥2 种非颜色线索区分</div><div class="tfail">失败 → 强化剪影/双编码；严重不达标退回占位</div></div><div class="tcard"><div class="tname">T5 区域色域 · C 待确认</div><div class="tcond">规则：A/B/D 按候选子集；C 段待 01/02 批准，未批准前按现行《关卡特化》检查</div><div class="tfail">失败 → 越界改回；C 不可读冲突按拟 R-028 回退旧主题，不改源文档</div></div><div class="tcard"><div class="tname">T6 工程内截图 · 未执行</div><div class="tcond">规则：T6 待工程内截图；离线 Godot 整数缩放/Nearest 截图与源稿一致、无第 17 色、减少闪烁无爆闪</div><div class="tfail">失败 → 修导入/着色器；修不好退占位；真机/性能另归 G3-QA 后续暂停</div></div></div>
+          <div class="fbt"><b>失败回退阶梯：</b>① 单资产修正 → 退回上一版或 Q1 灰盒/占位，不阻塞整包 ｜ ② 色板不足：先换槽，仍不足按<b>拟 R-027</b> 回退 18 色（必要时经 01 批准最高 20 色），全包更新 ｜ ③ 方向级/资产质量失败：按既有 <b>R-025</b> 退回灰盒/占位或 <span style="font-family:Consolas,monospace">backups/2026-12-15-pre-art-unfreeze/</span> ｜ ④ <b>不按日期砍质量</b>，未过 T1–T4 不得当最终稿。</div>
+        </div>
+      </div>
+
+      <div class="sec-title"><span class="num">C</span>四区段色彩与光照小样（候选） <span class="note">A 暖亮 → B 黄尘硬光 → C 冷铁压低 / 暖补给（待 01/02 确认，未批准前按现行《关卡特化》）→ D 深靛雷暴</span></div>
+      <div class="sgrid">
+        <div class="scard card">
+          <svg viewBox="0 0 360 130" width="330" height="119"><rect width="360" height="130" fill="#E8E1D0"/>
+        <rect y="46" width="360" height="34" fill="#C9A66B"/>
+        <rect y="80" width="360" height="50" fill="#6B6B4A"/>
+        <rect x="0" y="112" width="360" height="18" fill="#3B322A"/>
+        <rect x="34" y="64" width="52" height="34" fill="#8A5A2B"/><path d="M26 64 L60 42 L94 64 Z" fill="#3B322A"/>
+        <rect x="272" y="70" width="46" height="28" fill="#8A5A2B"/><path d="M264 70 L295 50 L326 70 Z" fill="#3B322A"/>
+        <rect x="112" y="52" width="14" height="36" fill="#3B322A"/><rect x="92" y="42" width="54" height="18" fill="#E8B4A0"/>
+        <rect x="198" y="60" width="10" height="28" fill="#3B322A"/><rect x="184" y="52" width="38" height="14" fill="#E8B4A0"/>
+        <rect x="150" y="28" width="20" height="6" fill="#E8B4A0"/><rect x="230" y="34" width="16" height="6" fill="#E8B4A0"/></svg>
+          <div class="stitle">A · 1-1 桃园村（2→3）</div>
+          <div class="sdesc">A1 春日暖光亮 → A2 黄昏斜阳</div>
+        </div>
+        <div class="scard card">
+          <svg viewBox="0 0 360 130" width="330" height="119"><rect width="360" height="130" fill="#C9A66B"/>
+        <rect y="70" width="360" height="60" fill="#8A5A2B"/>
+        <rect y="104" width="360" height="26" fill="#6B6B4A"/>
+        <rect x="0" y="36" width="360" height="14" fill="#E8E1D0" opacity=".55"/>
+        <rect x="30" y="46" width="14" height="82" fill="#3B322A"/><rect x="22" y="50" width="10" height="34" fill="#C79A3B"/>
+        <rect x="82" y="56" width="12" height="72" fill="#3B322A"/><rect x="94" y="58" width="30" height="12" fill="#C79A3B"/>
+        <rect x="150" y="52" width="14" height="76" fill="#3B322A"/><rect x="136" y="54" width="14" height="36" fill="#C79A3B"/>
+        <rect x="214" y="58" width="88" height="46" fill="#3B322A"/><rect x="204" y="46" width="108" height="12" fill="#8A5A2B"/>
+        <rect x="270" y="76" width="16" height="28" fill="#23282E"/>
+        <rect x="300" y="94" width="6" height="10" fill="#D4693B"/><rect x="56" y="96" width="6" height="10" fill="#D4693B"/>
+        <rect x="176" y="30" width="40" height="8" fill="#E8E1D0" opacity=".45"/></svg>
+          <div class="stitle">B · 1-2 黄巾营寨（4）</div>
+          <div class="sdesc">黄尘硬侧光、烟尘、经幡/火把</div>
+        </div>
+        <div class="scard card">
+          <svg viewBox="0 0 360 130" width="330" height="119"><rect width="360" height="130" fill="#5B6670"/>
+        <rect y="42" width="360" height="30" fill="#8C8F8A" opacity=".55"/>
+        <rect y="80" width="360" height="50" fill="#23282E"/>
+        <rect y="112" width="360" height="18" fill="#3B322A"/>
+        <rect x="26" y="42" width="64" height="74" fill="#5B6670"/><rect x="36" y="28" width="44" height="16" fill="#8C8F8A"/>
+        <rect x="268" y="42" width="66" height="74" fill="#5B6670"/><rect x="278" y="28" width="46" height="16" fill="#8C8F8A"/>
+        <rect x="112" y="50" width="136" height="64" fill="#8C8F8A"/>
+        <path d="M150 114 L150 78 Q180 50 210 78 L210 114 Z" fill="#23282E"/>
+        <rect x="166" y="94" width="28" height="20" fill="#D4693B"/>
+        <rect x="0" y="76" width="360" height="5" fill="#5B6670"/>
+        <rect x="240" y="98" width="74" height="6" fill="#C9A66B" opacity=".75"/></svg>
+          <div class="stitle">C · 1-3 巨鹿城道（5→3）</div>
+          <div class="sdesc">C1 冷铁烟霾，C2 城门暖补给；不先上血月/雷暴</div>
+        </div>
+        <div class="scard card">
+          <svg viewBox="0 0 360 130" width="330" height="119"><rect width="360" height="130" fill="#1B2233"/>
+        <rect y="30" width="360" height="46" fill="#2A2340"/>
+        <rect y="76" width="360" height="54" fill="#23282E"/>
+        <rect x="0" y="108" width="360" height="22" fill="#3B322A"/>
+        <rect x="82" y="94" width="196" height="22" fill="#2A2340"/><rect x="82" y="94" width="196" height="4" fill="#C9A66B"/>
+        <rect x="112" y="108" width="136" height="12" fill="#3B322A"/><rect x="112" y="108" width="136" height="3" fill="#C9A66B"/>
+        <path d="M252 18 L236 50 L254 48 L240 82 L276 40 L258 42 L270 18 Z" fill="#B9A7FF"/>
+        <path d="M60 100 L70 82 L80 100 Z" fill="#D4693B"/><path d="M296 100 L306 82 L316 100 Z" fill="#D4693B"/>
+        <g fill="#B9A7FF"><rect x="232" y="62" width="8" height="4"/><rect x="262" y="70" width="8" height="4"/><rect x="244" y="30" width="6" height="4"/></g></svg>
+          <div class="stitle">D · 1-Boss 张角祭坛（5）</div>
+          <div class="sdesc">深靛+夜蓝；雷紫白短促小面积；火用低饱和橙</div>
+        </div></div>
+
+      <footer class="docfoot"><span>依据：01 裁定 v0.1 · 默认口径 v0.2 D43–D47/§9 · 美术裁定 v0.4（保留） · 回退机制 R-025 / 拟 R-027</span><span>08-美术 / P0 评审包 v0.5-01 · Q0 规则/示意页（T1–T6 未执行/未通过）· 不作最终风格锁定</span></footer>
+    </div></body></html>
