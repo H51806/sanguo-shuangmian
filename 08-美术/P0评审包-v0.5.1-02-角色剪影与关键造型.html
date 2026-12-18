@@ -1,0 +1,1159 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#101216;}
+body{font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;color:#E8E1D0;-webkit-font-smoothing:antialiased;}
+.page{width:1600px;height:1900px;padding:34px 40px 26px;background:#14161A;position:relative;overflow:hidden;}
+.page:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#1b1e23 1px,transparent 1px),linear-gradient(90deg,#1b1e23 1px,transparent 1px);background-size:40px 40px;opacity:.35;pointer-events:none;}
+.page>*{position:relative;}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #C9A66B;padding-bottom:14px;margin-bottom:18px;}
+.eyebrow{font-size:14px;letter-spacing:2px;color:#C9A66B;font-weight:700;margin-bottom:6px;}
+h1{font-family:'SimSun','Songti SC','Noto Serif SC',serif;font-size:46px;line-height:1.05;margin:0 0 8px;letter-spacing:2px;color:#F3EDDD;}
+.sub{font-size:15px;color:#AFA895;letter-spacing:.5px;}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:620px;}
+.chip{font-size:13px;padding:5px 10px;border:1px solid #4a4d52;background:#1D2025;color:#D9D2BF;border-radius:2px;white-space:nowrap;}
+.chip.gold{border-color:#8A733F;color:#E5C98A;}
+.chip.red{border-color:#7A332B;color:#E38B7D;}
+.chip.violet{border-color:#5A4F88;color:#C9BBFF;}
+.sec-title{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;color:#F3EDDD;margin:16px 0 10px;letter-spacing:1px;}
+.sec-title .num{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;background:#C9A66B;color:#17191d;font-size:14px;font-weight:900;}
+.sec-title .note{font-size:13px;font-weight:400;color:#9C9685;margin-left:auto;letter-spacing:0;}
+.card{background:#1C1F24;border:1px solid #34383E;border-radius:3px;}
+.muted{color:#9C9685;}
+.small{font-size:13px;line-height:1.55;}
+svg{display:block}
+.sil *{fill:#0B0C0E!important;stroke:none!important;}
+footer.docfoot{margin-top:14px;border-top:1px solid #34383E;padding-top:9px;display:flex;justify-content:space-between;font-size:12px;color:#827D6E;letter-spacing:.5px;}
+
+.page{height:2140px}
+.statusbar2{margin:0 0 10px;padding:7px 10px;border:1px solid #8A733F;background:#221F19;color:#E5C98A;font-size:12px;line-height:1.45;font-weight:700;}
+.hier{border:1px solid #34383E;margin-bottom:12px;background:#CFC5AD;}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.ccard{padding:8px 9px 8px;}
+.ctop{display:flex;gap:6px;height:158px;}
+.silbox{width:95px;background:#CFC5AD;border:1px solid #2b2f34;position:relative;padding-top:4px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;}
+.minirow{display:flex;align-items:center;gap:4px;font-size:9px;font-weight:800;color:#3B322A;margin-top:2px;}
+.colbox{flex:1;background:#CFC5AD;border:1px solid #2b2f34;display:flex;justify-content:center;align-items:flex-start;padding-top:3px;}
+.cid{font:10.5px Consolas,monospace;color:#C9A66B;margin-top:6px;letter-spacing:.2px;line-height:1.25;min-height:24px;}
+.cname{font-size:17px;font-weight:900;color:#F3EDDD;margin:1px 0 2px;}
+.crole{font-size:10.8px;color:#D5CDB9;margin-bottom:3px;line-height:1.35;min-height:29px;} .crole span{color:#E9C98B;}
+ul.keys{margin:3px 0 4px 14px;padding:0;font-size:10.4px;color:#BDB6A4;line-height:1.42;min-height:48px;}
+.cchips{display:flex;flex-wrap:wrap;gap:3px;margin:3px 0;}
+.cchip{font-size:9.2px;padding:1px 4px;border:1px solid #3f4349;background:#171a1e;color:#CFC7B5;font-family:Consolas,'Microsoft YaHei',monospace;}
+.anim{font-size:9.5px;color:#A7A08E;line-height:1.4;margin-top:3px;min-height:40px;} .anim b{color:#C9A66B;}
+.read{font-size:10px;color:#D7B884;line-height:1.42;margin-top:3px;border-top:1px dashed #3a3e44;padding-top:3px;min-height:58px;}
+.tbl{width:100%;border-collapse:collapse;font-size:10.4px;background:#1C1F24;border:1px solid #34383E;}
+.tbl th{background:#24282E;color:#E9C98B;text-align:left;padding:4px 6px;font-size:10.4px;border-bottom:1px solid #3b3f45;}
+.tbl td{padding:4px 6px;border-bottom:1px solid #2c3036;color:#C8C0AE;line-height:1.36;vertical-align:top;}
+.tloc{font-weight:800;color:#F0E7D2!important;white-space:nowrap;}
+.tnote{color:#D7B884!important;}
+.reusegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:2px;}
+.reusecard{background:#1C1F24;border:1px solid #34383E;padding:8px 10px;font-size:10.8px;color:#BDB6A4;line-height:1.48;}
+.reusecard b{color:#E9C98B;}
+</style></head><body>
+    <div class="page">
+      <div class="top">
+        <div>
+          <div class="eyebrow">三国·无跃 / 第 1 章 DEMO · P0 评审包 v0.5.1-02</div>
+          <h1>角色剪影与关键造型 v0.5.1</h1>
+          <div class="sub">5 小怪（新增盾卒/钩镰手）+ 精英力士 + 张角 P1/P2 · 增补版 v0.5.1 · 2026-12-18 · 08 美术</div>
+        </div>
+        <div class="chips">
+          <span class="chip gold">Q2 候选草案</span><span class="chip">首批仅盾卒 / 钩镰手</span>
+          <span class="chip">复用骨架 · 不靠换色</span><span class="chip red">场景几何未冻结</span>
+          <span class="chip violet">P1/P2 与雷甲口径沿用 v0.4</span>
+        </div>
+      </div>
+
+      <div class="statusbar2">01 裁定 v0.1（含 2026-12-17 追加签核）· 02 v0.2 / 03 v0.2：首批只新增盾卒、钩镰手；1-2 弓手已锁 3 名、钩镰手仅 1-3 C1 0–2 首登 1 次；场景几何仍未冻结——本页只出角色与能力可读性候选，不锁最终风格。</div>
+
+      <div class="sec-title"><span class="num">A</span>体型层级与 25% 剪影辨识（7 角色 / 8 状态） <span class="note">黑白剪影 + 25% 缩略示意（未通过）；盲测与并排记录见 P0 v0.5-04；尺寸/PPU/碰撞占位待 03/04 冻结</span></div>
+      <div class="hier"><svg viewBox="0 0 1520 266" width="1520" height="266">
+      <rect width="1520" height="266" fill="#CFC5AD"/>
+      <line x1="26" y1="212" x2="1494" y2="212" stroke="#3B322A" stroke-width="3"/>
+      <line x1="26" y1="40" x2="1494" y2="40" stroke="#8A5A2B" stroke-width="1.5" stroke-dasharray="7 7"/>
+      <text x="30" y="31" font-size="13" fill="#3B322A">相对体型示意（非最终像素尺寸；小怪 48×96 / 精英 96×160 / Boss 128×192 仅占位草案，待 03/04 冻结）</text>
+      <svg x="34.0" y="15.4" width="120" height="204" viewBox="0 0 200 260"><g class="sil">
+<path d="M84 62 L46 48 L58 65 L40 76 L82 80 Z" fill="#C79A3B"/>
+<circle cx="92" cy="80" r="15" fill="#C9A66B"/>
+<path d="M77 74 Q86 58 104 62 L106 72 Q92 66 80 80 Z" fill="#C79A3B"/>
+<path d="M96 94 C118 96 132 114 128 142 L124 170 Q106 180 86 168 L84 134 C82 112 86 99 96 94 Z" fill="#8A5A2B"/>
+<path d="M94 120 L122 124 L124 152 L94 154 Z" fill="#3B322A"/>
+<path d="M84 160 L126 162 L126 172 L84 170 Z" fill="#C79A3B"/>
+<path d="M96 104 L88 152 Q87 160 94 160 Q100 156 100 148 L104 108 Z" fill="#8A5A2B"/>
+<path d="M122 110 L144 134 L152 128 L132 102 Z" fill="#8A5A2B"/>
+<circle cx="149" cy="132" r="6" fill="#C9A66B"/>
+<path d="M146 128 Q162 116 178 102 Q173 124 154 140 Z" fill="#8C8F8A"/>
+<path d="M148 132 Q160 122 170 112 Q166 126 154 136 Z" fill="#5B6670"/>
+<rect x="146" y="124" width="6" height="14" transform="rotate(-38 149 131)" fill="#23282E"/>
+<path d="M88 168 L76 236 L96 238 L102 172 Z" fill="#3B322A"/>
+<path d="M108 170 L120 234 L140 234 L124 166 Z" fill="#3B322A"/>
+<path d="M72 232 L98 232 L102 248 L66 248 Z" fill="#23282E"/>
+<path d="M116 232 L140 232 L146 248 L114 248 Z" fill="#23282E"/>
+</g></svg><text x="94" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">M01 散兵</text><svg x="218.0" y="15.4" width="120" height="204" viewBox="0 0 200 260"><g class="sil">
+<g transform="rotate(-12 82 68)"><rect x="74" y="52" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(-2 89 64)"><rect x="86" y="50" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(8 97 66)"><rect x="96" y="54" width="8" height="22" fill="#E8E1D0"/></g>
+<path d="M72 78 L90 72 L98 126 L80 132 Z" fill="#8A5A2B"/>
+<path d="M92 52 L68 42 L78 57 L64 64 L94 66 Z" fill="#C79A3B"/>
+<circle cx="106" cy="64" r="14" fill="#C9A66B"/>
+<path d="M91 60 Q98 44 116 48 L118 58 Q105 52 94 66 Z" fill="#C79A3B"/>
+<path d="M96 80 L120 80 L124 130 L114 160 L94 160 L88 128 Z" fill="#8A5A2B"/>
+<path d="M98 86 L118 86 L120 124 L100 128 Z" fill="#3B322A"/>
+<rect x="92" y="148" width="26" height="9" fill="#C79A3B"/>
+<path d="M94 160 L90 236 L106 236 L108 160 Z" fill="#3B322A"/>
+<path d="M110 160 L112 236 L128 236 L124 158 Z" fill="#3B322A"/>
+<path d="M88 234 L108 234 L114 248 L84 248 Z" fill="#23282E"/>
+<path d="M112 234 L130 234 L138 248 L112 248 Z" fill="#23282E"/>
+<path d="M94 92 L118 106 L116 114 L90 102 Z" fill="#8A5A2B"/>
+<path d="M118 94 L146 114 L142 122 L114 104 Z" fill="#8A5A2B"/>
+<path d="M138 42 Q184 118 142 198 Q172 120 138 50 Z" fill="#C9A66B"/>
+<path d="M139 46 L142 196 L139.5 196 L136.5 46 Z" fill="#E8E1D0"/>
+<path d="M118 108 L162 120 L160 120.8 L116 108.8 Z" fill="#E8E1D0"/>
+<path d="M162 120 L154 115 L155 123 Z" fill="#8C8F8A"/>
+</g></svg><text x="278" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">M02 弓手</text><svg x="401.0" y="15.4" width="122" height="204" viewBox="0 0 200 260"><g class="sil">
+<path d="M150 40 L134 234 L126 232 L142 38 Z" fill="#8A5A2B"/>
+<circle cx="145" cy="34" r="9" fill="#C9A66B"/>
+<rect x="138" y="52" width="12" height="7" transform="rotate(-4 144 55)" fill="#C9A66B"/>
+<rect x="136" y="72" width="12" height="7" transform="rotate(-4 142 75)" fill="#C9A66B"/>
+<rect x="134" y="92" width="12" height="7" transform="rotate(-4 140 95)" fill="#C9A66B"/>
+<rect x="131" y="112" width="12" height="7" transform="rotate(-4 137 115)" fill="#C9A66B"/>
+<rect x="129" y="132" width="12" height="7" transform="rotate(-4 135 135)" fill="#C9A66B"/>
+<rect x="127" y="152" width="12" height="7" transform="rotate(-4 133 155)" fill="#C9A66B"/>
+<rect x="125" y="172" width="12" height="7" transform="rotate(-4 131 175)" fill="#C9A66B"/>
+<rect x="123" y="192" width="12" height="7" transform="rotate(-4 129 195)" fill="#C9A66B"/>
+<rect x="121" y="212" width="12" height="7" transform="rotate(-4 127 215)" fill="#C9A66B"/>
+<path d="M88 62 Q96 34 104 24 Q110 44 110 64 Z" fill="#C79A3B"/>
+<circle cx="100" cy="64" r="12" fill="#C9A66B"/>
+<path d="M88 60 Q96 46 112 50 L112 60 Q100 54 90 68 Z" fill="#C79A3B"/>
+<path d="M92 78 Q100 74 108 80 L116 126 Q122 162 114 196 L128 226 L120 236 L102 224 L98 246 L86 246 L90 214 L80 232 L70 222 L90 182 Q84 150 90 120 Z" fill="#2A2340"/>
+<path d="M98 84 L106 84 L112 150 L104 220 L98 220 L102 150 Z" fill="#8A5A2B"/>
+<rect x="90" y="140" width="30" height="7" fill="#C79A3B"/>
+<path d="M90 86 L60 110 L50 144 L60 148 L72 116 L94 98 Z" fill="#2A2340"/>
+<circle cx="53" cy="148" r="5" fill="#C9A66B"/>
+<path d="M108 88 L136 130 L144 126 L116 80 Z" fill="#2A2340"/>
+<circle cx="139" cy="130" r="6" fill="#C9A66B"/>
+<g transform="rotate(-16 43 75)"><rect x="36" y="64" width="14" height="22" fill="#E8E1D0"/><rect x="39" y="69" width="8" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(14 160 88)"><rect x="154" y="78" width="13" height="20" fill="#E8E1D0"/><rect x="157" y="83" width="7" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(28 133 38)"><rect x="128" y="30" width="11" height="17" fill="#E8E1D0"/><rect x="131" y="34" width="5" height="3" fill="#B9A7FF"/></g>
+</g></svg><text x="462" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">M03 妖术师</text><svg x="573.0" y="15.4" width="154" height="204" viewBox="0 0 200 260"><g class="sil">
+<!-- rear body / legs -->
+<path d="M46 124 Q60 104 82 108 L94 166 L88 236 L58 236 L52 174 Z" fill="#8A5A2B"/>
+<path d="M54 128 L82 128 L86 166 L60 170 Z" fill="#3B322A"/>
+<path d="M50 166 L90 168 L90 178 L50 176 Z" fill="#C79A3B"/>
+<path d="M56 168 L48 234 L70 238 L72 168 Z" fill="#3B322A"/>
+<path d="M72 168 L78 238 L98 234 L86 168 Z" fill="#3B322A"/>
+<path d="M44 234 L72 234 L76 248 L40 248 Z" fill="#23282E"/>
+<path d="M74 234 L100 234 L104 248 L74 248 Z" fill="#23282E"/>
+<!-- small head, low cap, short back cloth (not tall crown) -->
+<path d="M60 88 L34 76 L46 92 L30 102 L64 102 Z" fill="#C79A3B"/>
+<circle cx="76" cy="96" r="14" fill="#C9A66B"/>
+<path d="M62 90 Q74 74 92 80 L94 90 Q80 84 64 98 Z" fill="#C79A3B"/>
+<!-- short weapon peeks over shield top -->
+<path d="M132 102 L158 54 L164 57 L138 106 Z" fill="#C9A66B"/>
+<path d="M156 56 L180 40 L168 62 L160 66 Z" fill="#8C8F8A"/>
+<path d="M154 60 L168 54 L162 66 Z" fill="#5B6670"/>
+<!-- large front shield: cold-iron rim + wood face + dark planks -->
+<path d="M98 86 Q136 72 172 88 L176 222 Q142 246 100 226 Z" fill="#5B6670"/>
+<path d="M108 100 Q138 90 162 102 L165 214 Q142 232 110 218 Z" fill="#8A5A2B"/>
+<path d="M124 98 L130 98 L132 222 L126 224 Z" fill="#3B322A"/>
+<path d="M146 96 L152 96 L154 220 L148 222 Z" fill="#3B322A"/>
+<path d="M106 110 Q138 98 164 108 L164 118 Q138 108 108 120 Z" fill="#5B6670"/>
+<path d="M112 196 L156 200 L154 208 L114 204 Z" fill="#C9A66B"/>
+<g fill="#E8E1D0"><circle cx="112" cy="110" r="3"/><circle cx="162" cy="112" r="3"/><circle cx="114" cy="214" r="3"/><circle cx="160" cy="220" r="3"/></g>
+<!-- gripping arm -->
+<path d="M84 132 L106 154 L116 148 L94 122 Z" fill="#8A5A2B"/>
+</g></svg><text x="650" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">S01 盾卒</text><svg x="782.0" y="15.4" width="112" height="204" viewBox="0 0 200 260"><g class="sil">
+<!-- thin legs in short-hop pose: wide negative space between legs -->
+<path d="M86 164 L64 188 L42 204 L48 214 L74 202 L98 174 Z" fill="#3B322A"/>
+<path d="M40 196 L54 202 L50 216 L34 210 Z" fill="#23282E"/>
+<path d="M100 166 L118 194 L140 214 L134 224 L108 206 L88 180 Z" fill="#3B322A"/>
+<path d="M132 208 L148 220 L140 232 L126 220 Z" fill="#23282E"/>
+<!-- compact torso + low flat headband tails -->
+<path d="M82 118 Q100 108 116 120 L120 148 L108 170 L84 166 L76 144 Z" fill="#8A5A2B"/>
+<path d="M86 126 L110 126 L114 150 L88 154 Z" fill="#3B322A"/>
+<path d="M82 158 L114 162 L112 170 L82 166 Z" fill="#C79A3B"/>
+<circle cx="104" cy="102" r="12" fill="#C9A66B"/>
+<path d="M90 98 Q102 84 118 88 L120 98 Q106 92 92 106 Z" fill="#C79A3B"/>
+<path d="M96 94 L66 88 L80 96 L62 102 L98 102 Z" fill="#C79A3B"/>
+<!-- arms gripping long pole -->
+<path d="M112 124 L138 114 L140 122 L114 136 Z" fill="#8A5A2B"/>
+<circle cx="138" cy="118" r="5" fill="#C9A66B"/>
+<path d="M82 140 L58 150 L54 142 L78 130 Z" fill="#8A5A2B"/>
+<circle cx="56" cy="146" r="5" fill="#C9A66B"/>
+<!-- long hook spear: diagonal thin shaft, spear point, crescent hook -->
+<path d="M42 160 L176 78 L180 84 L46 166 Z" fill="#C9A66B"/>
+<path d="M44 161 L178 80 L179 82 L45 163 Z" fill="#3B322A"/>
+<path d="M172 80 L194 54 L184 88 Z" fill="#8C8F8A"/>
+<path fill-rule="evenodd" d="M164 82 Q186 86 190 108 Q180 98 166 98 Q158 94 156 84 Z M166 88 Q178 90 182 99 Q176 94 168 94 Q163 92 162 87 Z" fill="#5B6670"/>
+<path d="M174 78 L180 82 L176 88 L170 84 Z" fill="#23282E"/>
+</g></svg><text x="838" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">H01 钩镰手</text><svg x="937.0" y="15.4" width="166" height="204" viewBox="0 0 200 260"><g class="sil">
+<path d="M38 128 Q44 82 80 72 Q100 66 120 72 Q156 82 162 128 L158 176 Q142 194 100 194 Q58 194 42 176 Z" fill="#8A5A2B"/>
+<path d="M46 120 Q54 88 86 80 L96 96 Q70 100 62 128 Z" fill="#C9A66B"/>
+<path d="M154 120 Q146 88 114 80 L104 96 Q130 100 138 128 Z" fill="#C9A66B"/>
+<path d="M64 130 L136 130 L130 170 L70 170 Z" fill="#3B322A"/>
+<circle cx="100" cy="90" r="14" fill="#C9A66B"/>
+<path d="M86 84 Q98 70 116 76 L118 86 Q102 80 88 92 Z" fill="#C79A3B"/>
+<path d="M112 78 L134 68 L127 82 L140 88 L114 88 Z" fill="#C79A3B"/>
+<path d="M46 172 L154 172 L154 186 L46 186 Z" fill="#C79A3B"/>
+<path d="M62 96 Q34 108 30 158 Q28 194 52 202 Q74 196 72 164 L76 122 Z" fill="#8A5A2B"/>
+<rect x="31" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="54" cy="201" r="19" fill="#C9A66B"/>
+<path d="M138 96 Q166 108 170 158 Q172 194 148 202 Q126 196 128 164 L124 122 Z" fill="#8A5A2B"/>
+<rect x="129" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="146" cy="201" r="19" fill="#C9A66B"/>
+<path d="M68 190 L62 236 L88 240 L92 190 Z" fill="#3B322A"/>
+<path d="M108 190 L112 240 L138 236 L132 190 Z" fill="#3B322A"/>
+<path d="M58 236 L90 236 L94 248 L56 248 Z" fill="#23282E"/>
+<path d="M110 236 L142 236 L146 248 L112 248 Z" fill="#23282E"/>
+</g></svg><text x="1020" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">E01 力士</text><svg x="1133.0" y="15.4" width="164" height="204" viewBox="0 0 200 260"><g class="sil">
+<path d="M72 102 Q40 130 34 164 L44 166 Q52 138 78 116 Z" fill="#C79A3B"/>
+<path d="M128 100 Q162 130 170 166 L160 168 Q152 138 122 114 Z" fill="#C79A3B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M72 86 Q100 76 128 86 L142 132 L150 192 L126 206 L114 168 L86 168 L74 206 L50 192 L58 132 Z" fill="#C9A66B"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M62 110 L48 144 L60 162 L78 150 L76 106 Z" fill="#C9A66B"/>
+<path d="M54 146 L66 160 L76 150 L64 138 Z" fill="#2A2340"/>
+<path d="M134 104 L150 138 L138 148 L124 114 Z" fill="#C9A66B"/>
+<circle cx="146" cy="142" r="6" fill="#C9A66B"/>
+<path d="M138 138 L168 60 L176 64 L148 146 Z" fill="#E8E1D0"/>
+<path d="M142 140 L170 68 L173 70 L146 143 Z" fill="#8C8F8A"/>
+<path d="M136 136 L152 146 L148 154 L132 144 Z" fill="#2A2340"/>
+<path d="M138 146 Q128 168 134 186 L140 184 Q136 168 144 150 Z" fill="#C79A3B"/>
+<path d="M54 192 L44 246 L72 246 L84 228 L100 246 L116 246 L128 228 L140 246 L158 246 L146 192 L126 204 L114 178 L86 178 L74 204 Z" fill="#C9A66B"/>
+<path d="M50 236 L74 226 L84 228 L72 246 L44 246 Z" fill="#8A5A2B"/>
+<path d="M156 236 L132 226 L126 204 L146 192 L158 246 Z" fill="#8A5A2B"/>
+<path d="M84 180 L100 232 L116 180 Z" fill="#C79A3B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+</g></svg><text x="1215" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">B01 张角 P1</text><svg x="1323.0" y="15.4" width="164" height="204" viewBox="0 0 200 260"><g class="sil">
+<path d="M72 86 Q100 76 128 86 L170 116 Q174 134 166 152 L144 170 L122 142 L124 104 L120 164 L80 164 L78 104 L76 142 L58 170 L36 152 Q28 134 32 116 Z" fill="#C9A66B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<path d="M70 54 L58 48 L66 60 L54 66 L74 66 Z" fill="#C79A3B"/>
+<path d="M130 54 L142 48 L134 60 L146 66 L126 66 Z" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M38 130 L52 166 L70 158 L64 124 Z" fill="#C79A3B"/>
+<circle cx="46" cy="162" r="6" fill="#C9A66B"/>
+<path d="M162 130 L150 164 L136 154 L142 122 Z" fill="#C79A3B"/>
+<circle cx="154" cy="160" r="6" fill="#C9A66B"/>
+<path d="M152 136 L178 50 L188 54 L162 144 Z" fill="#E8E1D0"/>
+<path d="M156 139 L181 57 L184 59 L160 142 Z" fill="#8C8F8A"/>
+<path d="M150 134 L166 144 L162 152 L146 142 Z" fill="#2A2340"/>
+<path d="M152 144 Q142 168 148 188 L154 186 Q150 168 158 148 Z" fill="#C79A3B"/>
+<path d="M64 174 L26 204 L44 214 L14 238 L58 230 L76 202 L88 182 Z" fill="#C9A66B"/>
+<path d="M136 174 L174 204 L156 214 L186 238 L142 230 L124 202 L112 182 Z" fill="#C9A66B"/>
+<path d="M84 178 L100 234 L116 178 Z" fill="#C9A66B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+<path d="M24 232 L52 226 L58 230 L14 238 Z" fill="#B9A7FF"/>
+<path d="M176 232 L148 226 L142 230 L186 238 Z" fill="#B9A7FF"/>
+<path d="M80 228 L98 228 L100 248 L76 248 Z" fill="#23282E"/>
+<path d="M104 228 L122 228 L126 248 L104 248 Z" fill="#23282E"/>
+<g transform="rotate(-38 18 86)"><rect x="12" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="15" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-16 50 46)"><rect x="44" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="47" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(16 150 46)"><rect x="144" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="147" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(38 182 86)"><rect x="176" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="179" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(72 186 154)"><rect x="180" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="183" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-72 14 154)"><rect x="8" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="11" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+</g></svg><text x="1405" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#23282E">B01 张角 P2</text>
+    </svg></div>
+
+      <div class="sec-title"><span class="num">B</span>关键造型（8 状态：5 小怪 / 力士 / 张角 P1 / 张角 P2） <span class="note">左：黑白剪影 + 25%；右：16 色色块关键造型（示意）；盾卒/钩镰手为候选，不锁最终风格</span></div>
+      <div class="cgrid">
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<path d="M84 62 L46 48 L58 65 L40 76 L82 80 Z" fill="#C79A3B"/>
+<circle cx="92" cy="80" r="15" fill="#C9A66B"/>
+<path d="M77 74 Q86 58 104 62 L106 72 Q92 66 80 80 Z" fill="#C79A3B"/>
+<path d="M96 94 C118 96 132 114 128 142 L124 170 Q106 180 86 168 L84 134 C82 112 86 99 96 94 Z" fill="#8A5A2B"/>
+<path d="M94 120 L122 124 L124 152 L94 154 Z" fill="#3B322A"/>
+<path d="M84 160 L126 162 L126 172 L84 170 Z" fill="#C79A3B"/>
+<path d="M96 104 L88 152 Q87 160 94 160 Q100 156 100 148 L104 108 Z" fill="#8A5A2B"/>
+<path d="M122 110 L144 134 L152 128 L132 102 Z" fill="#8A5A2B"/>
+<circle cx="149" cy="132" r="6" fill="#C9A66B"/>
+<path d="M146 128 Q162 116 178 102 Q173 124 154 140 Z" fill="#8C8F8A"/>
+<path d="M148 132 Q160 122 170 112 Q166 126 154 136 Z" fill="#5B6670"/>
+<rect x="146" y="124" width="6" height="14" transform="rotate(-38 149 131)" fill="#23282E"/>
+<path d="M88 168 L76 236 L96 238 L102 172 Z" fill="#3B322A"/>
+<path d="M108 170 L120 234 L140 234 L124 166 Z" fill="#3B322A"/>
+<path d="M72 232 L98 232 L102 248 L66 248 Z" fill="#23282E"/>
+<path d="M116 232 L140 232 L146 248 L114 248 Z" fill="#23282E"/>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<path d="M84 62 L46 48 L58 65 L40 76 L82 80 Z" fill="#C79A3B"/>
+<circle cx="92" cy="80" r="15" fill="#C9A66B"/>
+<path d="M77 74 Q86 58 104 62 L106 72 Q92 66 80 80 Z" fill="#C79A3B"/>
+<path d="M96 94 C118 96 132 114 128 142 L124 170 Q106 180 86 168 L84 134 C82 112 86 99 96 94 Z" fill="#8A5A2B"/>
+<path d="M94 120 L122 124 L124 152 L94 154 Z" fill="#3B322A"/>
+<path d="M84 160 L126 162 L126 172 L84 170 Z" fill="#C79A3B"/>
+<path d="M96 104 L88 152 Q87 160 94 160 Q100 156 100 148 L104 108 Z" fill="#8A5A2B"/>
+<path d="M122 110 L144 134 L152 128 L132 102 Z" fill="#8A5A2B"/>
+<circle cx="149" cy="132" r="6" fill="#C9A66B"/>
+<path d="M146 128 Q162 116 178 102 Q173 124 154 140 Z" fill="#8C8F8A"/>
+<path d="M148 132 Q160 122 170 112 Q166 126 154 136 Z" fill="#5B6670"/>
+<rect x="146" y="124" width="6" height="14" transform="rotate(-38 149 131)" fill="#23282E"/>
+<path d="M88 168 L76 236 L96 238 L102 172 Z" fill="#3B322A"/>
+<path d="M108 170 L120 234 L140 234 L124 166 Z" fill="#3B322A"/>
+<path d="M72 232 L98 232 L102 248 L66 248 Z" fill="#23282E"/>
+<path d="M116 232 L140 232 L146 248 L114 248 Z" fill="#23282E"/>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<path d="M84 62 L46 48 L58 65 L40 76 L82 80 Z" fill="#C79A3B"/>
+<circle cx="92" cy="80" r="15" fill="#C9A66B"/>
+<path d="M77 74 Q86 58 104 62 L106 72 Q92 66 80 80 Z" fill="#C79A3B"/>
+<path d="M96 94 C118 96 132 114 128 142 L124 170 Q106 180 86 168 L84 134 C82 112 86 99 96 94 Z" fill="#8A5A2B"/>
+<path d="M94 120 L122 124 L124 152 L94 154 Z" fill="#3B322A"/>
+<path d="M84 160 L126 162 L126 172 L84 170 Z" fill="#C79A3B"/>
+<path d="M96 104 L88 152 Q87 160 94 160 Q100 156 100 148 L104 108 Z" fill="#8A5A2B"/>
+<path d="M122 110 L144 134 L152 128 L132 102 Z" fill="#8A5A2B"/>
+<circle cx="149" cy="132" r="6" fill="#C9A66B"/>
+<path d="M146 128 Q162 116 178 102 Q173 124 154 140 Z" fill="#8C8F8A"/>
+<path d="M148 132 Q160 122 170 112 Q166 126 154 136 Z" fill="#5B6670"/>
+<rect x="146" y="124" width="6" height="14" transform="rotate(-38 149 131)" fill="#23282E"/>
+<path d="M88 168 L76 236 L96 238 L102 172 Z" fill="#3B322A"/>
+<path d="M108 170 L120 234 L140 234 L124 166 Z" fill="#3B322A"/>
+<path d="M72 232 L98 232 L102 248 L66 248 Z" fill="#23282E"/>
+<path d="M116 232 L140 232 L146 248 L114 248 Z" fill="#23282E"/>
+</g><g class="col">
+<path d="M84 62 L46 48 L58 65 L40 76 L82 80 Z" fill="#C79A3B"/>
+<circle cx="92" cy="80" r="15" fill="#C9A66B"/>
+<path d="M77 74 Q86 58 104 62 L106 72 Q92 66 80 80 Z" fill="#C79A3B"/>
+<path d="M96 94 C118 96 132 114 128 142 L124 170 Q106 180 86 168 L84 134 C82 112 86 99 96 94 Z" fill="#8A5A2B"/>
+<path d="M94 120 L122 124 L124 152 L94 154 Z" fill="#3B322A"/>
+<path d="M84 160 L126 162 L126 172 L84 170 Z" fill="#C79A3B"/>
+<path d="M96 104 L88 152 Q87 160 94 160 Q100 156 100 148 L104 108 Z" fill="#8A5A2B"/>
+<path d="M122 110 L144 134 L152 128 L132 102 Z" fill="#8A5A2B"/>
+<circle cx="149" cy="132" r="6" fill="#C9A66B"/>
+<path d="M146 128 Q162 116 178 102 Q173 124 154 140 Z" fill="#8C8F8A"/>
+<path d="M148 132 Q160 122 170 112 Q166 126 154 136 Z" fill="#5B6670"/>
+<rect x="146" y="124" width="6" height="14" transform="rotate(-38 149 131)" fill="#23282E"/>
+<path d="M88 168 L76 236 L96 238 L102 172 Z" fill="#3B322A"/>
+<path d="M108 170 L120 234 L140 234 L124 166 Z" fill="#3B322A"/>
+<path d="M72 232 L98 232 L102 248 L66 248 Z" fill="#23282E"/>
+<path d="M116 232 L140 232 L146 248 L114 248 Z" fill="#23282E"/>
+</g></svg></div>
+          </div>
+          <div class="cid">CH-1-M01</div>
+          <div class="cname">黄巾散兵</div>
+          <div class="crole">基础近战 / 教学沙包 · <span>1.0×（最矮、前倾）</span></div>
+          <ul class="keys"><li>佝偻前倾的三角躯干</li><li>黄巾飘带向后挑出</li><li>短弧刀只在右侧突出</li></ul>
+          <div class="cchips"><span class="cchip">#C79A3B 头巾</span><span class="cchip">#8A5A2B 粗布</span><span class="cchip">#3B322A 暗部</span><span class="cchip">#C9A66B 肤/亮面</span><span class="cchip">#5B6670 刀铁</span></div>
+          <div class="anim"><b>动画：</b>共享底色：idle / walk / hit / death；attack 按原排期（帧数待 02/03）</div>
+          <div class="read">基础填充与 Boss P1 召唤；与钩镰手比：无长钩枪/细腿短跳；与盾卒比：无大盾正面。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<g transform="rotate(-12 82 68)"><rect x="74" y="52" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(-2 89 64)"><rect x="86" y="50" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(8 97 66)"><rect x="96" y="54" width="8" height="22" fill="#E8E1D0"/></g>
+<path d="M72 78 L90 72 L98 126 L80 132 Z" fill="#8A5A2B"/>
+<path d="M92 52 L68 42 L78 57 L64 64 L94 66 Z" fill="#C79A3B"/>
+<circle cx="106" cy="64" r="14" fill="#C9A66B"/>
+<path d="M91 60 Q98 44 116 48 L118 58 Q105 52 94 66 Z" fill="#C79A3B"/>
+<path d="M96 80 L120 80 L124 130 L114 160 L94 160 L88 128 Z" fill="#8A5A2B"/>
+<path d="M98 86 L118 86 L120 124 L100 128 Z" fill="#3B322A"/>
+<rect x="92" y="148" width="26" height="9" fill="#C79A3B"/>
+<path d="M94 160 L90 236 L106 236 L108 160 Z" fill="#3B322A"/>
+<path d="M110 160 L112 236 L128 236 L124 158 Z" fill="#3B322A"/>
+<path d="M88 234 L108 234 L114 248 L84 248 Z" fill="#23282E"/>
+<path d="M112 234 L130 234 L138 248 L112 248 Z" fill="#23282E"/>
+<path d="M94 92 L118 106 L116 114 L90 102 Z" fill="#8A5A2B"/>
+<path d="M118 94 L146 114 L142 122 L114 104 Z" fill="#8A5A2B"/>
+<path d="M138 42 Q184 118 142 198 Q172 120 138 50 Z" fill="#C9A66B"/>
+<path d="M139 46 L142 196 L139.5 196 L136.5 46 Z" fill="#E8E1D0"/>
+<path d="M118 108 L162 120 L160 120.8 L116 108.8 Z" fill="#E8E1D0"/>
+<path d="M162 120 L154 115 L155 123 Z" fill="#8C8F8A"/>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<g transform="rotate(-12 82 68)"><rect x="74" y="52" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(-2 89 64)"><rect x="86" y="50" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(8 97 66)"><rect x="96" y="54" width="8" height="22" fill="#E8E1D0"/></g>
+<path d="M72 78 L90 72 L98 126 L80 132 Z" fill="#8A5A2B"/>
+<path d="M92 52 L68 42 L78 57 L64 64 L94 66 Z" fill="#C79A3B"/>
+<circle cx="106" cy="64" r="14" fill="#C9A66B"/>
+<path d="M91 60 Q98 44 116 48 L118 58 Q105 52 94 66 Z" fill="#C79A3B"/>
+<path d="M96 80 L120 80 L124 130 L114 160 L94 160 L88 128 Z" fill="#8A5A2B"/>
+<path d="M98 86 L118 86 L120 124 L100 128 Z" fill="#3B322A"/>
+<rect x="92" y="148" width="26" height="9" fill="#C79A3B"/>
+<path d="M94 160 L90 236 L106 236 L108 160 Z" fill="#3B322A"/>
+<path d="M110 160 L112 236 L128 236 L124 158 Z" fill="#3B322A"/>
+<path d="M88 234 L108 234 L114 248 L84 248 Z" fill="#23282E"/>
+<path d="M112 234 L130 234 L138 248 L112 248 Z" fill="#23282E"/>
+<path d="M94 92 L118 106 L116 114 L90 102 Z" fill="#8A5A2B"/>
+<path d="M118 94 L146 114 L142 122 L114 104 Z" fill="#8A5A2B"/>
+<path d="M138 42 Q184 118 142 198 Q172 120 138 50 Z" fill="#C9A66B"/>
+<path d="M139 46 L142 196 L139.5 196 L136.5 46 Z" fill="#E8E1D0"/>
+<path d="M118 108 L162 120 L160 120.8 L116 108.8 Z" fill="#E8E1D0"/>
+<path d="M162 120 L154 115 L155 123 Z" fill="#8C8F8A"/>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<g transform="rotate(-12 82 68)"><rect x="74" y="52" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(-2 89 64)"><rect x="86" y="50" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(8 97 66)"><rect x="96" y="54" width="8" height="22" fill="#E8E1D0"/></g>
+<path d="M72 78 L90 72 L98 126 L80 132 Z" fill="#8A5A2B"/>
+<path d="M92 52 L68 42 L78 57 L64 64 L94 66 Z" fill="#C79A3B"/>
+<circle cx="106" cy="64" r="14" fill="#C9A66B"/>
+<path d="M91 60 Q98 44 116 48 L118 58 Q105 52 94 66 Z" fill="#C79A3B"/>
+<path d="M96 80 L120 80 L124 130 L114 160 L94 160 L88 128 Z" fill="#8A5A2B"/>
+<path d="M98 86 L118 86 L120 124 L100 128 Z" fill="#3B322A"/>
+<rect x="92" y="148" width="26" height="9" fill="#C79A3B"/>
+<path d="M94 160 L90 236 L106 236 L108 160 Z" fill="#3B322A"/>
+<path d="M110 160 L112 236 L128 236 L124 158 Z" fill="#3B322A"/>
+<path d="M88 234 L108 234 L114 248 L84 248 Z" fill="#23282E"/>
+<path d="M112 234 L130 234 L138 248 L112 248 Z" fill="#23282E"/>
+<path d="M94 92 L118 106 L116 114 L90 102 Z" fill="#8A5A2B"/>
+<path d="M118 94 L146 114 L142 122 L114 104 Z" fill="#8A5A2B"/>
+<path d="M138 42 Q184 118 142 198 Q172 120 138 50 Z" fill="#C9A66B"/>
+<path d="M139 46 L142 196 L139.5 196 L136.5 46 Z" fill="#E8E1D0"/>
+<path d="M118 108 L162 120 L160 120.8 L116 108.8 Z" fill="#E8E1D0"/>
+<path d="M162 120 L154 115 L155 123 Z" fill="#8C8F8A"/>
+</g><g class="col">
+<g transform="rotate(-12 82 68)"><rect x="74" y="52" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(-2 89 64)"><rect x="86" y="50" width="8" height="22" fill="#E8E1D0"/></g>
+<g transform="rotate(8 97 66)"><rect x="96" y="54" width="8" height="22" fill="#E8E1D0"/></g>
+<path d="M72 78 L90 72 L98 126 L80 132 Z" fill="#8A5A2B"/>
+<path d="M92 52 L68 42 L78 57 L64 64 L94 66 Z" fill="#C79A3B"/>
+<circle cx="106" cy="64" r="14" fill="#C9A66B"/>
+<path d="M91 60 Q98 44 116 48 L118 58 Q105 52 94 66 Z" fill="#C79A3B"/>
+<path d="M96 80 L120 80 L124 130 L114 160 L94 160 L88 128 Z" fill="#8A5A2B"/>
+<path d="M98 86 L118 86 L120 124 L100 128 Z" fill="#3B322A"/>
+<rect x="92" y="148" width="26" height="9" fill="#C79A3B"/>
+<path d="M94 160 L90 236 L106 236 L108 160 Z" fill="#3B322A"/>
+<path d="M110 160 L112 236 L128 236 L124 158 Z" fill="#3B322A"/>
+<path d="M88 234 L108 234 L114 248 L84 248 Z" fill="#23282E"/>
+<path d="M112 234 L130 234 L138 248 L112 248 Z" fill="#23282E"/>
+<path d="M94 92 L118 106 L116 114 L90 102 Z" fill="#8A5A2B"/>
+<path d="M118 94 L146 114 L142 122 L114 104 Z" fill="#8A5A2B"/>
+<path d="M138 42 Q184 118 142 198 Q172 120 138 50 Z" fill="#C9A66B"/>
+<path d="M139 46 L142 196 L139.5 196 L136.5 46 Z" fill="#E8E1D0"/>
+<path d="M118 108 L162 120 L160 120.8 L116 108.8 Z" fill="#E8E1D0"/>
+<path d="M162 120 L154 115 L155 123 Z" fill="#8C8F8A"/>
+</g></svg></div>
+          </div>
+          <div class="cid">CH-1-M02</div>
+          <div class="cname">黄巾弓手</div>
+          <div class="crole">远程牵制 · <span>1.05×（直背竖线）</span></div>
+          <ul class="keys"><li>直背高挑的竖线</li><li>长弓大弧占右侧轮廓</li><li>背筒三张符纸作尖齿</li></ul>
+          <div class="cchips"><span class="cchip">#C79A3B 头巾/饰</span><span class="cchip">#3B322A 衣</span><span class="cchip">#C9A66B 弓木</span><span class="cchip">#E8E1D0 符纸/弦</span><span class="cchip">#5B6670 箭头</span></div>
+          <div class="anim"><b>动画：</b>共享底色：idle / walk / hit / death；attack 按原排期（帧数待 02/03）</div>
+          <div class="read">长弓大弧+直背；钩镰手使用斜长钩枪+细腿短跳，不复制弓弧与符箭筒。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<path d="M150 40 L134 234 L126 232 L142 38 Z" fill="#8A5A2B"/>
+<circle cx="145" cy="34" r="9" fill="#C9A66B"/>
+<rect x="138" y="52" width="12" height="7" transform="rotate(-4 144 55)" fill="#C9A66B"/>
+<rect x="136" y="72" width="12" height="7" transform="rotate(-4 142 75)" fill="#C9A66B"/>
+<rect x="134" y="92" width="12" height="7" transform="rotate(-4 140 95)" fill="#C9A66B"/>
+<rect x="131" y="112" width="12" height="7" transform="rotate(-4 137 115)" fill="#C9A66B"/>
+<rect x="129" y="132" width="12" height="7" transform="rotate(-4 135 135)" fill="#C9A66B"/>
+<rect x="127" y="152" width="12" height="7" transform="rotate(-4 133 155)" fill="#C9A66B"/>
+<rect x="125" y="172" width="12" height="7" transform="rotate(-4 131 175)" fill="#C9A66B"/>
+<rect x="123" y="192" width="12" height="7" transform="rotate(-4 129 195)" fill="#C9A66B"/>
+<rect x="121" y="212" width="12" height="7" transform="rotate(-4 127 215)" fill="#C9A66B"/>
+<path d="M88 62 Q96 34 104 24 Q110 44 110 64 Z" fill="#C79A3B"/>
+<circle cx="100" cy="64" r="12" fill="#C9A66B"/>
+<path d="M88 60 Q96 46 112 50 L112 60 Q100 54 90 68 Z" fill="#C79A3B"/>
+<path d="M92 78 Q100 74 108 80 L116 126 Q122 162 114 196 L128 226 L120 236 L102 224 L98 246 L86 246 L90 214 L80 232 L70 222 L90 182 Q84 150 90 120 Z" fill="#2A2340"/>
+<path d="M98 84 L106 84 L112 150 L104 220 L98 220 L102 150 Z" fill="#8A5A2B"/>
+<rect x="90" y="140" width="30" height="7" fill="#C79A3B"/>
+<path d="M90 86 L60 110 L50 144 L60 148 L72 116 L94 98 Z" fill="#2A2340"/>
+<circle cx="53" cy="148" r="5" fill="#C9A66B"/>
+<path d="M108 88 L136 130 L144 126 L116 80 Z" fill="#2A2340"/>
+<circle cx="139" cy="130" r="6" fill="#C9A66B"/>
+<g transform="rotate(-16 43 75)"><rect x="36" y="64" width="14" height="22" fill="#E8E1D0"/><rect x="39" y="69" width="8" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(14 160 88)"><rect x="154" y="78" width="13" height="20" fill="#E8E1D0"/><rect x="157" y="83" width="7" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(28 133 38)"><rect x="128" y="30" width="11" height="17" fill="#E8E1D0"/><rect x="131" y="34" width="5" height="3" fill="#B9A7FF"/></g>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<path d="M150 40 L134 234 L126 232 L142 38 Z" fill="#8A5A2B"/>
+<circle cx="145" cy="34" r="9" fill="#C9A66B"/>
+<rect x="138" y="52" width="12" height="7" transform="rotate(-4 144 55)" fill="#C9A66B"/>
+<rect x="136" y="72" width="12" height="7" transform="rotate(-4 142 75)" fill="#C9A66B"/>
+<rect x="134" y="92" width="12" height="7" transform="rotate(-4 140 95)" fill="#C9A66B"/>
+<rect x="131" y="112" width="12" height="7" transform="rotate(-4 137 115)" fill="#C9A66B"/>
+<rect x="129" y="132" width="12" height="7" transform="rotate(-4 135 135)" fill="#C9A66B"/>
+<rect x="127" y="152" width="12" height="7" transform="rotate(-4 133 155)" fill="#C9A66B"/>
+<rect x="125" y="172" width="12" height="7" transform="rotate(-4 131 175)" fill="#C9A66B"/>
+<rect x="123" y="192" width="12" height="7" transform="rotate(-4 129 195)" fill="#C9A66B"/>
+<rect x="121" y="212" width="12" height="7" transform="rotate(-4 127 215)" fill="#C9A66B"/>
+<path d="M88 62 Q96 34 104 24 Q110 44 110 64 Z" fill="#C79A3B"/>
+<circle cx="100" cy="64" r="12" fill="#C9A66B"/>
+<path d="M88 60 Q96 46 112 50 L112 60 Q100 54 90 68 Z" fill="#C79A3B"/>
+<path d="M92 78 Q100 74 108 80 L116 126 Q122 162 114 196 L128 226 L120 236 L102 224 L98 246 L86 246 L90 214 L80 232 L70 222 L90 182 Q84 150 90 120 Z" fill="#2A2340"/>
+<path d="M98 84 L106 84 L112 150 L104 220 L98 220 L102 150 Z" fill="#8A5A2B"/>
+<rect x="90" y="140" width="30" height="7" fill="#C79A3B"/>
+<path d="M90 86 L60 110 L50 144 L60 148 L72 116 L94 98 Z" fill="#2A2340"/>
+<circle cx="53" cy="148" r="5" fill="#C9A66B"/>
+<path d="M108 88 L136 130 L144 126 L116 80 Z" fill="#2A2340"/>
+<circle cx="139" cy="130" r="6" fill="#C9A66B"/>
+<g transform="rotate(-16 43 75)"><rect x="36" y="64" width="14" height="22" fill="#E8E1D0"/><rect x="39" y="69" width="8" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(14 160 88)"><rect x="154" y="78" width="13" height="20" fill="#E8E1D0"/><rect x="157" y="83" width="7" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(28 133 38)"><rect x="128" y="30" width="11" height="17" fill="#E8E1D0"/><rect x="131" y="34" width="5" height="3" fill="#B9A7FF"/></g>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<path d="M150 40 L134 234 L126 232 L142 38 Z" fill="#8A5A2B"/>
+<circle cx="145" cy="34" r="9" fill="#C9A66B"/>
+<rect x="138" y="52" width="12" height="7" transform="rotate(-4 144 55)" fill="#C9A66B"/>
+<rect x="136" y="72" width="12" height="7" transform="rotate(-4 142 75)" fill="#C9A66B"/>
+<rect x="134" y="92" width="12" height="7" transform="rotate(-4 140 95)" fill="#C9A66B"/>
+<rect x="131" y="112" width="12" height="7" transform="rotate(-4 137 115)" fill="#C9A66B"/>
+<rect x="129" y="132" width="12" height="7" transform="rotate(-4 135 135)" fill="#C9A66B"/>
+<rect x="127" y="152" width="12" height="7" transform="rotate(-4 133 155)" fill="#C9A66B"/>
+<rect x="125" y="172" width="12" height="7" transform="rotate(-4 131 175)" fill="#C9A66B"/>
+<rect x="123" y="192" width="12" height="7" transform="rotate(-4 129 195)" fill="#C9A66B"/>
+<rect x="121" y="212" width="12" height="7" transform="rotate(-4 127 215)" fill="#C9A66B"/>
+<path d="M88 62 Q96 34 104 24 Q110 44 110 64 Z" fill="#C79A3B"/>
+<circle cx="100" cy="64" r="12" fill="#C9A66B"/>
+<path d="M88 60 Q96 46 112 50 L112 60 Q100 54 90 68 Z" fill="#C79A3B"/>
+<path d="M92 78 Q100 74 108 80 L116 126 Q122 162 114 196 L128 226 L120 236 L102 224 L98 246 L86 246 L90 214 L80 232 L70 222 L90 182 Q84 150 90 120 Z" fill="#2A2340"/>
+<path d="M98 84 L106 84 L112 150 L104 220 L98 220 L102 150 Z" fill="#8A5A2B"/>
+<rect x="90" y="140" width="30" height="7" fill="#C79A3B"/>
+<path d="M90 86 L60 110 L50 144 L60 148 L72 116 L94 98 Z" fill="#2A2340"/>
+<circle cx="53" cy="148" r="5" fill="#C9A66B"/>
+<path d="M108 88 L136 130 L144 126 L116 80 Z" fill="#2A2340"/>
+<circle cx="139" cy="130" r="6" fill="#C9A66B"/>
+<g transform="rotate(-16 43 75)"><rect x="36" y="64" width="14" height="22" fill="#E8E1D0"/><rect x="39" y="69" width="8" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(14 160 88)"><rect x="154" y="78" width="13" height="20" fill="#E8E1D0"/><rect x="157" y="83" width="7" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(28 133 38)"><rect x="128" y="30" width="11" height="17" fill="#E8E1D0"/><rect x="131" y="34" width="5" height="3" fill="#B9A7FF"/></g>
+</g><g class="col">
+<path d="M150 40 L134 234 L126 232 L142 38 Z" fill="#8A5A2B"/>
+<circle cx="145" cy="34" r="9" fill="#C9A66B"/>
+<rect x="138" y="52" width="12" height="7" transform="rotate(-4 144 55)" fill="#C9A66B"/>
+<rect x="136" y="72" width="12" height="7" transform="rotate(-4 142 75)" fill="#C9A66B"/>
+<rect x="134" y="92" width="12" height="7" transform="rotate(-4 140 95)" fill="#C9A66B"/>
+<rect x="131" y="112" width="12" height="7" transform="rotate(-4 137 115)" fill="#C9A66B"/>
+<rect x="129" y="132" width="12" height="7" transform="rotate(-4 135 135)" fill="#C9A66B"/>
+<rect x="127" y="152" width="12" height="7" transform="rotate(-4 133 155)" fill="#C9A66B"/>
+<rect x="125" y="172" width="12" height="7" transform="rotate(-4 131 175)" fill="#C9A66B"/>
+<rect x="123" y="192" width="12" height="7" transform="rotate(-4 129 195)" fill="#C9A66B"/>
+<rect x="121" y="212" width="12" height="7" transform="rotate(-4 127 215)" fill="#C9A66B"/>
+<path d="M88 62 Q96 34 104 24 Q110 44 110 64 Z" fill="#C79A3B"/>
+<circle cx="100" cy="64" r="12" fill="#C9A66B"/>
+<path d="M88 60 Q96 46 112 50 L112 60 Q100 54 90 68 Z" fill="#C79A3B"/>
+<path d="M92 78 Q100 74 108 80 L116 126 Q122 162 114 196 L128 226 L120 236 L102 224 L98 246 L86 246 L90 214 L80 232 L70 222 L90 182 Q84 150 90 120 Z" fill="#2A2340"/>
+<path d="M98 84 L106 84 L112 150 L104 220 L98 220 L102 150 Z" fill="#8A5A2B"/>
+<rect x="90" y="140" width="30" height="7" fill="#C79A3B"/>
+<path d="M90 86 L60 110 L50 144 L60 148 L72 116 L94 98 Z" fill="#2A2340"/>
+<circle cx="53" cy="148" r="5" fill="#C9A66B"/>
+<path d="M108 88 L136 130 L144 126 L116 80 Z" fill="#2A2340"/>
+<circle cx="139" cy="130" r="6" fill="#C9A66B"/>
+<g transform="rotate(-16 43 75)"><rect x="36" y="64" width="14" height="22" fill="#E8E1D0"/><rect x="39" y="69" width="8" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(14 160 88)"><rect x="154" y="78" width="13" height="20" fill="#E8E1D0"/><rect x="157" y="83" width="7" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(28 133 38)"><rect x="128" y="30" width="11" height="17" fill="#E8E1D0"/><rect x="131" y="34" width="5" height="3" fill="#B9A7FF"/></g>
+</g></svg></div>
+          </div>
+          <div class="cid">CH-1-M03</div>
+          <div class="cname">黄巾妖术师</div>
+          <div class="crole">后排增益 / 控制 · <span>1.15×（瘦高长袍）</span></div>
+          <ul class="keys"><li>细长杖形躯干</li><li>九节杖 9 节结 + 杖首</li><li>三张漂浮符脱离身体</li></ul>
+          <div class="cchips"><span class="cchip">#C79A3B 头巾/符</span><span class="cchip">#2A2340 袍暗</span><span class="cchip">#8A5A2B 袍中</span><span class="cchip">#E8E1D0 符纸</span><span class="cchip">#B9A7FF 仅符边 1–2px</span></div>
+          <div class="anim"><b>动画：</b>共享底色：idle / walk / hit / death；attack 按原排期（帧数待 02/03）</div>
+          <div class="read">与张角高冠重点区分：无冠、无宽袍、无长剑；靠九节杖+3 浮符+瘦长袍识别。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<!-- rear body / legs -->
+<path d="M46 124 Q60 104 82 108 L94 166 L88 236 L58 236 L52 174 Z" fill="#8A5A2B"/>
+<path d="M54 128 L82 128 L86 166 L60 170 Z" fill="#3B322A"/>
+<path d="M50 166 L90 168 L90 178 L50 176 Z" fill="#C79A3B"/>
+<path d="M56 168 L48 234 L70 238 L72 168 Z" fill="#3B322A"/>
+<path d="M72 168 L78 238 L98 234 L86 168 Z" fill="#3B322A"/>
+<path d="M44 234 L72 234 L76 248 L40 248 Z" fill="#23282E"/>
+<path d="M74 234 L100 234 L104 248 L74 248 Z" fill="#23282E"/>
+<!-- small head, low cap, short back cloth (not tall crown) -->
+<path d="M60 88 L34 76 L46 92 L30 102 L64 102 Z" fill="#C79A3B"/>
+<circle cx="76" cy="96" r="14" fill="#C9A66B"/>
+<path d="M62 90 Q74 74 92 80 L94 90 Q80 84 64 98 Z" fill="#C79A3B"/>
+<!-- short weapon peeks over shield top -->
+<path d="M132 102 L158 54 L164 57 L138 106 Z" fill="#C9A66B"/>
+<path d="M156 56 L180 40 L168 62 L160 66 Z" fill="#8C8F8A"/>
+<path d="M154 60 L168 54 L162 66 Z" fill="#5B6670"/>
+<!-- large front shield: cold-iron rim + wood face + dark planks -->
+<path d="M98 86 Q136 72 172 88 L176 222 Q142 246 100 226 Z" fill="#5B6670"/>
+<path d="M108 100 Q138 90 162 102 L165 214 Q142 232 110 218 Z" fill="#8A5A2B"/>
+<path d="M124 98 L130 98 L132 222 L126 224 Z" fill="#3B322A"/>
+<path d="M146 96 L152 96 L154 220 L148 222 Z" fill="#3B322A"/>
+<path d="M106 110 Q138 98 164 108 L164 118 Q138 108 108 120 Z" fill="#5B6670"/>
+<path d="M112 196 L156 200 L154 208 L114 204 Z" fill="#C9A66B"/>
+<g fill="#E8E1D0"><circle cx="112" cy="110" r="3"/><circle cx="162" cy="112" r="3"/><circle cx="114" cy="214" r="3"/><circle cx="160" cy="220" r="3"/></g>
+<!-- gripping arm -->
+<path d="M84 132 L106 154 L116 148 L94 122 Z" fill="#8A5A2B"/>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<!-- rear body / legs -->
+<path d="M46 124 Q60 104 82 108 L94 166 L88 236 L58 236 L52 174 Z" fill="#8A5A2B"/>
+<path d="M54 128 L82 128 L86 166 L60 170 Z" fill="#3B322A"/>
+<path d="M50 166 L90 168 L90 178 L50 176 Z" fill="#C79A3B"/>
+<path d="M56 168 L48 234 L70 238 L72 168 Z" fill="#3B322A"/>
+<path d="M72 168 L78 238 L98 234 L86 168 Z" fill="#3B322A"/>
+<path d="M44 234 L72 234 L76 248 L40 248 Z" fill="#23282E"/>
+<path d="M74 234 L100 234 L104 248 L74 248 Z" fill="#23282E"/>
+<!-- small head, low cap, short back cloth (not tall crown) -->
+<path d="M60 88 L34 76 L46 92 L30 102 L64 102 Z" fill="#C79A3B"/>
+<circle cx="76" cy="96" r="14" fill="#C9A66B"/>
+<path d="M62 90 Q74 74 92 80 L94 90 Q80 84 64 98 Z" fill="#C79A3B"/>
+<!-- short weapon peeks over shield top -->
+<path d="M132 102 L158 54 L164 57 L138 106 Z" fill="#C9A66B"/>
+<path d="M156 56 L180 40 L168 62 L160 66 Z" fill="#8C8F8A"/>
+<path d="M154 60 L168 54 L162 66 Z" fill="#5B6670"/>
+<!-- large front shield: cold-iron rim + wood face + dark planks -->
+<path d="M98 86 Q136 72 172 88 L176 222 Q142 246 100 226 Z" fill="#5B6670"/>
+<path d="M108 100 Q138 90 162 102 L165 214 Q142 232 110 218 Z" fill="#8A5A2B"/>
+<path d="M124 98 L130 98 L132 222 L126 224 Z" fill="#3B322A"/>
+<path d="M146 96 L152 96 L154 220 L148 222 Z" fill="#3B322A"/>
+<path d="M106 110 Q138 98 164 108 L164 118 Q138 108 108 120 Z" fill="#5B6670"/>
+<path d="M112 196 L156 200 L154 208 L114 204 Z" fill="#C9A66B"/>
+<g fill="#E8E1D0"><circle cx="112" cy="110" r="3"/><circle cx="162" cy="112" r="3"/><circle cx="114" cy="214" r="3"/><circle cx="160" cy="220" r="3"/></g>
+<!-- gripping arm -->
+<path d="M84 132 L106 154 L116 148 L94 122 Z" fill="#8A5A2B"/>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<!-- rear body / legs -->
+<path d="M46 124 Q60 104 82 108 L94 166 L88 236 L58 236 L52 174 Z" fill="#8A5A2B"/>
+<path d="M54 128 L82 128 L86 166 L60 170 Z" fill="#3B322A"/>
+<path d="M50 166 L90 168 L90 178 L50 176 Z" fill="#C79A3B"/>
+<path d="M56 168 L48 234 L70 238 L72 168 Z" fill="#3B322A"/>
+<path d="M72 168 L78 238 L98 234 L86 168 Z" fill="#3B322A"/>
+<path d="M44 234 L72 234 L76 248 L40 248 Z" fill="#23282E"/>
+<path d="M74 234 L100 234 L104 248 L74 248 Z" fill="#23282E"/>
+<!-- small head, low cap, short back cloth (not tall crown) -->
+<path d="M60 88 L34 76 L46 92 L30 102 L64 102 Z" fill="#C79A3B"/>
+<circle cx="76" cy="96" r="14" fill="#C9A66B"/>
+<path d="M62 90 Q74 74 92 80 L94 90 Q80 84 64 98 Z" fill="#C79A3B"/>
+<!-- short weapon peeks over shield top -->
+<path d="M132 102 L158 54 L164 57 L138 106 Z" fill="#C9A66B"/>
+<path d="M156 56 L180 40 L168 62 L160 66 Z" fill="#8C8F8A"/>
+<path d="M154 60 L168 54 L162 66 Z" fill="#5B6670"/>
+<!-- large front shield: cold-iron rim + wood face + dark planks -->
+<path d="M98 86 Q136 72 172 88 L176 222 Q142 246 100 226 Z" fill="#5B6670"/>
+<path d="M108 100 Q138 90 162 102 L165 214 Q142 232 110 218 Z" fill="#8A5A2B"/>
+<path d="M124 98 L130 98 L132 222 L126 224 Z" fill="#3B322A"/>
+<path d="M146 96 L152 96 L154 220 L148 222 Z" fill="#3B322A"/>
+<path d="M106 110 Q138 98 164 108 L164 118 Q138 108 108 120 Z" fill="#5B6670"/>
+<path d="M112 196 L156 200 L154 208 L114 204 Z" fill="#C9A66B"/>
+<g fill="#E8E1D0"><circle cx="112" cy="110" r="3"/><circle cx="162" cy="112" r="3"/><circle cx="114" cy="214" r="3"/><circle cx="160" cy="220" r="3"/></g>
+<!-- gripping arm -->
+<path d="M84 132 L106 154 L116 148 L94 122 Z" fill="#8A5A2B"/>
+</g><g class="col">
+<!-- rear body / legs -->
+<path d="M46 124 Q60 104 82 108 L94 166 L88 236 L58 236 L52 174 Z" fill="#8A5A2B"/>
+<path d="M54 128 L82 128 L86 166 L60 170 Z" fill="#3B322A"/>
+<path d="M50 166 L90 168 L90 178 L50 176 Z" fill="#C79A3B"/>
+<path d="M56 168 L48 234 L70 238 L72 168 Z" fill="#3B322A"/>
+<path d="M72 168 L78 238 L98 234 L86 168 Z" fill="#3B322A"/>
+<path d="M44 234 L72 234 L76 248 L40 248 Z" fill="#23282E"/>
+<path d="M74 234 L100 234 L104 248 L74 248 Z" fill="#23282E"/>
+<!-- small head, low cap, short back cloth (not tall crown) -->
+<path d="M60 88 L34 76 L46 92 L30 102 L64 102 Z" fill="#C79A3B"/>
+<circle cx="76" cy="96" r="14" fill="#C9A66B"/>
+<path d="M62 90 Q74 74 92 80 L94 90 Q80 84 64 98 Z" fill="#C79A3B"/>
+<!-- short weapon peeks over shield top -->
+<path d="M132 102 L158 54 L164 57 L138 106 Z" fill="#C9A66B"/>
+<path d="M156 56 L180 40 L168 62 L160 66 Z" fill="#8C8F8A"/>
+<path d="M154 60 L168 54 L162 66 Z" fill="#5B6670"/>
+<!-- large front shield: cold-iron rim + wood face + dark planks -->
+<path d="M98 86 Q136 72 172 88 L176 222 Q142 246 100 226 Z" fill="#5B6670"/>
+<path d="M108 100 Q138 90 162 102 L165 214 Q142 232 110 218 Z" fill="#8A5A2B"/>
+<path d="M124 98 L130 98 L132 222 L126 224 Z" fill="#3B322A"/>
+<path d="M146 96 L152 96 L154 220 L148 222 Z" fill="#3B322A"/>
+<path d="M106 110 Q138 98 164 108 L164 118 Q138 108 108 120 Z" fill="#5B6670"/>
+<path d="M112 196 L156 200 L154 208 L114 204 Z" fill="#C9A66B"/>
+<g fill="#E8E1D0"><circle cx="112" cy="110" r="3"/><circle cx="162" cy="112" r="3"/><circle cx="114" cy="214" r="3"/><circle cx="160" cy="220" r="3"/></g>
+<!-- gripping arm -->
+<path d="M84 132 L106 154 L116 148 L94 122 Z" fill="#8A5A2B"/>
+</g></svg></div>
+          </div>
+          <div class="cid">S01（建议 ID，待 02/01 定）</div>
+          <div class="cname">黄巾盾卒</div>
+          <div class="crole">中型前排屏障 / 破防教学 · <span>大盾正面约 1.0×高；碰撞仍 48×96 占位</span></div>
+          <ul class="keys"><li>一人高大盾形成竖直正面</li><li>短兵从盾侧/盾上探出</li><li>背后无盾；可绕背/从上踩头</li></ul>
+          <div class="cchips"><span class="cchip">#5B6670 盾铁</span><span class="cchip">#8A5A2B 盾木/衣</span><span class="cchip">#3B322A 暗部</span><span class="cchip">#C79A3B 头巾/腰巾</span><span class="cchip">#E8E1D0 米白小高光</span></div>
+          <div class="anim"><b>动画：</b>复用散兵腿/躯干底稿；新增候选：举盾格挡、盾撞、破盾硬直（帧数待 02/03）</div>
+          <div class="read">正面挡轻击；重击/4 连段收尾破盾，1-1 不依赖倒转。盾面大平面区别于 E01 山形巨肩，绝不做小号力士。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<!-- thin legs in short-hop pose: wide negative space between legs -->
+<path d="M86 164 L64 188 L42 204 L48 214 L74 202 L98 174 Z" fill="#3B322A"/>
+<path d="M40 196 L54 202 L50 216 L34 210 Z" fill="#23282E"/>
+<path d="M100 166 L118 194 L140 214 L134 224 L108 206 L88 180 Z" fill="#3B322A"/>
+<path d="M132 208 L148 220 L140 232 L126 220 Z" fill="#23282E"/>
+<!-- compact torso + low flat headband tails -->
+<path d="M82 118 Q100 108 116 120 L120 148 L108 170 L84 166 L76 144 Z" fill="#8A5A2B"/>
+<path d="M86 126 L110 126 L114 150 L88 154 Z" fill="#3B322A"/>
+<path d="M82 158 L114 162 L112 170 L82 166 Z" fill="#C79A3B"/>
+<circle cx="104" cy="102" r="12" fill="#C9A66B"/>
+<path d="M90 98 Q102 84 118 88 L120 98 Q106 92 92 106 Z" fill="#C79A3B"/>
+<path d="M96 94 L66 88 L80 96 L62 102 L98 102 Z" fill="#C79A3B"/>
+<!-- arms gripping long pole -->
+<path d="M112 124 L138 114 L140 122 L114 136 Z" fill="#8A5A2B"/>
+<circle cx="138" cy="118" r="5" fill="#C9A66B"/>
+<path d="M82 140 L58 150 L54 142 L78 130 Z" fill="#8A5A2B"/>
+<circle cx="56" cy="146" r="5" fill="#C9A66B"/>
+<!-- long hook spear: diagonal thin shaft, spear point, crescent hook -->
+<path d="M42 160 L176 78 L180 84 L46 166 Z" fill="#C9A66B"/>
+<path d="M44 161 L178 80 L179 82 L45 163 Z" fill="#3B322A"/>
+<path d="M172 80 L194 54 L184 88 Z" fill="#8C8F8A"/>
+<path fill-rule="evenodd" d="M164 82 Q186 86 190 108 Q180 98 166 98 Q158 94 156 84 Z M166 88 Q178 90 182 99 Q176 94 168 94 Q163 92 162 87 Z" fill="#5B6670"/>
+<path d="M174 78 L180 82 L176 88 L170 84 Z" fill="#23282E"/>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<!-- thin legs in short-hop pose: wide negative space between legs -->
+<path d="M86 164 L64 188 L42 204 L48 214 L74 202 L98 174 Z" fill="#3B322A"/>
+<path d="M40 196 L54 202 L50 216 L34 210 Z" fill="#23282E"/>
+<path d="M100 166 L118 194 L140 214 L134 224 L108 206 L88 180 Z" fill="#3B322A"/>
+<path d="M132 208 L148 220 L140 232 L126 220 Z" fill="#23282E"/>
+<!-- compact torso + low flat headband tails -->
+<path d="M82 118 Q100 108 116 120 L120 148 L108 170 L84 166 L76 144 Z" fill="#8A5A2B"/>
+<path d="M86 126 L110 126 L114 150 L88 154 Z" fill="#3B322A"/>
+<path d="M82 158 L114 162 L112 170 L82 166 Z" fill="#C79A3B"/>
+<circle cx="104" cy="102" r="12" fill="#C9A66B"/>
+<path d="M90 98 Q102 84 118 88 L120 98 Q106 92 92 106 Z" fill="#C79A3B"/>
+<path d="M96 94 L66 88 L80 96 L62 102 L98 102 Z" fill="#C79A3B"/>
+<!-- arms gripping long pole -->
+<path d="M112 124 L138 114 L140 122 L114 136 Z" fill="#8A5A2B"/>
+<circle cx="138" cy="118" r="5" fill="#C9A66B"/>
+<path d="M82 140 L58 150 L54 142 L78 130 Z" fill="#8A5A2B"/>
+<circle cx="56" cy="146" r="5" fill="#C9A66B"/>
+<!-- long hook spear: diagonal thin shaft, spear point, crescent hook -->
+<path d="M42 160 L176 78 L180 84 L46 166 Z" fill="#C9A66B"/>
+<path d="M44 161 L178 80 L179 82 L45 163 Z" fill="#3B322A"/>
+<path d="M172 80 L194 54 L184 88 Z" fill="#8C8F8A"/>
+<path fill-rule="evenodd" d="M164 82 Q186 86 190 108 Q180 98 166 98 Q158 94 156 84 Z M166 88 Q178 90 182 99 Q176 94 168 94 Q163 92 162 87 Z" fill="#5B6670"/>
+<path d="M174 78 L180 82 L176 88 L170 84 Z" fill="#23282E"/>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<!-- thin legs in short-hop pose: wide negative space between legs -->
+<path d="M86 164 L64 188 L42 204 L48 214 L74 202 L98 174 Z" fill="#3B322A"/>
+<path d="M40 196 L54 202 L50 216 L34 210 Z" fill="#23282E"/>
+<path d="M100 166 L118 194 L140 214 L134 224 L108 206 L88 180 Z" fill="#3B322A"/>
+<path d="M132 208 L148 220 L140 232 L126 220 Z" fill="#23282E"/>
+<!-- compact torso + low flat headband tails -->
+<path d="M82 118 Q100 108 116 120 L120 148 L108 170 L84 166 L76 144 Z" fill="#8A5A2B"/>
+<path d="M86 126 L110 126 L114 150 L88 154 Z" fill="#3B322A"/>
+<path d="M82 158 L114 162 L112 170 L82 166 Z" fill="#C79A3B"/>
+<circle cx="104" cy="102" r="12" fill="#C9A66B"/>
+<path d="M90 98 Q102 84 118 88 L120 98 Q106 92 92 106 Z" fill="#C79A3B"/>
+<path d="M96 94 L66 88 L80 96 L62 102 L98 102 Z" fill="#C79A3B"/>
+<!-- arms gripping long pole -->
+<path d="M112 124 L138 114 L140 122 L114 136 Z" fill="#8A5A2B"/>
+<circle cx="138" cy="118" r="5" fill="#C9A66B"/>
+<path d="M82 140 L58 150 L54 142 L78 130 Z" fill="#8A5A2B"/>
+<circle cx="56" cy="146" r="5" fill="#C9A66B"/>
+<!-- long hook spear: diagonal thin shaft, spear point, crescent hook -->
+<path d="M42 160 L176 78 L180 84 L46 166 Z" fill="#C9A66B"/>
+<path d="M44 161 L178 80 L179 82 L45 163 Z" fill="#3B322A"/>
+<path d="M172 80 L194 54 L184 88 Z" fill="#8C8F8A"/>
+<path fill-rule="evenodd" d="M164 82 Q186 86 190 108 Q180 98 166 98 Q158 94 156 84 Z M166 88 Q178 90 182 99 Q176 94 168 94 Q163 92 162 87 Z" fill="#5B6670"/>
+<path d="M174 78 L180 82 L176 88 L170 84 Z" fill="#23282E"/>
+</g><g class="col">
+<!-- thin legs in short-hop pose: wide negative space between legs -->
+<path d="M86 164 L64 188 L42 204 L48 214 L74 202 L98 174 Z" fill="#3B322A"/>
+<path d="M40 196 L54 202 L50 216 L34 210 Z" fill="#23282E"/>
+<path d="M100 166 L118 194 L140 214 L134 224 L108 206 L88 180 Z" fill="#3B322A"/>
+<path d="M132 208 L148 220 L140 232 L126 220 Z" fill="#23282E"/>
+<!-- compact torso + low flat headband tails -->
+<path d="M82 118 Q100 108 116 120 L120 148 L108 170 L84 166 L76 144 Z" fill="#8A5A2B"/>
+<path d="M86 126 L110 126 L114 150 L88 154 Z" fill="#3B322A"/>
+<path d="M82 158 L114 162 L112 170 L82 166 Z" fill="#C79A3B"/>
+<circle cx="104" cy="102" r="12" fill="#C9A66B"/>
+<path d="M90 98 Q102 84 118 88 L120 98 Q106 92 92 106 Z" fill="#C79A3B"/>
+<path d="M96 94 L66 88 L80 96 L62 102 L98 102 Z" fill="#C79A3B"/>
+<!-- arms gripping long pole -->
+<path d="M112 124 L138 114 L140 122 L114 136 Z" fill="#8A5A2B"/>
+<circle cx="138" cy="118" r="5" fill="#C9A66B"/>
+<path d="M82 140 L58 150 L54 142 L78 130 Z" fill="#8A5A2B"/>
+<circle cx="56" cy="146" r="5" fill="#C9A66B"/>
+<!-- long hook spear: diagonal thin shaft, spear point, crescent hook -->
+<path d="M42 160 L176 78 L180 84 L46 166 Z" fill="#C9A66B"/>
+<path d="M44 161 L178 80 L179 82 L45 163 Z" fill="#3B322A"/>
+<path d="M172 80 L194 54 L184 88 Z" fill="#8C8F8A"/>
+<path fill-rule="evenodd" d="M164 82 Q186 86 190 108 Q180 98 166 98 Q158 94 156 84 Z M166 88 Q178 90 182 99 Q176 94 168 94 Q163 92 162 87 Z" fill="#5B6670"/>
+<path d="M174 78 L180 82 L176 88 L170 84 Z" fill="#23282E"/>
+</g></svg></div>
+          </div>
+          <div class="cid">H01（建议 ID，待 02/01 定）</div>
+          <div class="cname">黄巾钩镰手</div>
+          <div class="crole">小型垂直骚扰 / 轻甲机动 · <span>约 0.85 视觉比例（48×96 占位）</span></div>
+          <ul class="keys"><li>细长腿+短跳腾空留断脚负形</li><li>长柄钩枪向右上挑出</li><li>低平短巾带；无高尖帽/长弓弧</li></ul>
+          <div class="cchips"><span class="cchip">#8A5A2B 衣</span><span class="cchip">#3B322A 暗部</span><span class="cchip">#C79A3B 头巾/短带</span><span class="cchip">#C9A66B 木柄</span><span class="cchip">#5B6670 钩镰</span></div>
+          <div class="anim"><b>动画：</b>复用弓手/散兵小体型基底；新增候选：短跳换位、横扫、上勾蓄力与命中（帧数待 02/03）</div>
+          <div class="read">短跳上勾只伤害+轻击退，不强制拉下天花板；靠细腿+钩枪+短跳读成垂直骚扰，不做第二张弓。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<path d="M38 128 Q44 82 80 72 Q100 66 120 72 Q156 82 162 128 L158 176 Q142 194 100 194 Q58 194 42 176 Z" fill="#8A5A2B"/>
+<path d="M46 120 Q54 88 86 80 L96 96 Q70 100 62 128 Z" fill="#C9A66B"/>
+<path d="M154 120 Q146 88 114 80 L104 96 Q130 100 138 128 Z" fill="#C9A66B"/>
+<path d="M64 130 L136 130 L130 170 L70 170 Z" fill="#3B322A"/>
+<circle cx="100" cy="90" r="14" fill="#C9A66B"/>
+<path d="M86 84 Q98 70 116 76 L118 86 Q102 80 88 92 Z" fill="#C79A3B"/>
+<path d="M112 78 L134 68 L127 82 L140 88 L114 88 Z" fill="#C79A3B"/>
+<path d="M46 172 L154 172 L154 186 L46 186 Z" fill="#C79A3B"/>
+<path d="M62 96 Q34 108 30 158 Q28 194 52 202 Q74 196 72 164 L76 122 Z" fill="#8A5A2B"/>
+<rect x="31" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="54" cy="201" r="19" fill="#C9A66B"/>
+<path d="M138 96 Q166 108 170 158 Q172 194 148 202 Q126 196 128 164 L124 122 Z" fill="#8A5A2B"/>
+<rect x="129" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="146" cy="201" r="19" fill="#C9A66B"/>
+<path d="M68 190 L62 236 L88 240 L92 190 Z" fill="#3B322A"/>
+<path d="M108 190 L112 240 L138 236 L132 190 Z" fill="#3B322A"/>
+<path d="M58 236 L90 236 L94 248 L56 248 Z" fill="#23282E"/>
+<path d="M110 236 L142 236 L146 248 L112 248 Z" fill="#23282E"/>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<path d="M38 128 Q44 82 80 72 Q100 66 120 72 Q156 82 162 128 L158 176 Q142 194 100 194 Q58 194 42 176 Z" fill="#8A5A2B"/>
+<path d="M46 120 Q54 88 86 80 L96 96 Q70 100 62 128 Z" fill="#C9A66B"/>
+<path d="M154 120 Q146 88 114 80 L104 96 Q130 100 138 128 Z" fill="#C9A66B"/>
+<path d="M64 130 L136 130 L130 170 L70 170 Z" fill="#3B322A"/>
+<circle cx="100" cy="90" r="14" fill="#C9A66B"/>
+<path d="M86 84 Q98 70 116 76 L118 86 Q102 80 88 92 Z" fill="#C79A3B"/>
+<path d="M112 78 L134 68 L127 82 L140 88 L114 88 Z" fill="#C79A3B"/>
+<path d="M46 172 L154 172 L154 186 L46 186 Z" fill="#C79A3B"/>
+<path d="M62 96 Q34 108 30 158 Q28 194 52 202 Q74 196 72 164 L76 122 Z" fill="#8A5A2B"/>
+<rect x="31" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="54" cy="201" r="19" fill="#C9A66B"/>
+<path d="M138 96 Q166 108 170 158 Q172 194 148 202 Q126 196 128 164 L124 122 Z" fill="#8A5A2B"/>
+<rect x="129" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="146" cy="201" r="19" fill="#C9A66B"/>
+<path d="M68 190 L62 236 L88 240 L92 190 Z" fill="#3B322A"/>
+<path d="M108 190 L112 240 L138 236 L132 190 Z" fill="#3B322A"/>
+<path d="M58 236 L90 236 L94 248 L56 248 Z" fill="#23282E"/>
+<path d="M110 236 L142 236 L146 248 L112 248 Z" fill="#23282E"/>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<path d="M38 128 Q44 82 80 72 Q100 66 120 72 Q156 82 162 128 L158 176 Q142 194 100 194 Q58 194 42 176 Z" fill="#8A5A2B"/>
+<path d="M46 120 Q54 88 86 80 L96 96 Q70 100 62 128 Z" fill="#C9A66B"/>
+<path d="M154 120 Q146 88 114 80 L104 96 Q130 100 138 128 Z" fill="#C9A66B"/>
+<path d="M64 130 L136 130 L130 170 L70 170 Z" fill="#3B322A"/>
+<circle cx="100" cy="90" r="14" fill="#C9A66B"/>
+<path d="M86 84 Q98 70 116 76 L118 86 Q102 80 88 92 Z" fill="#C79A3B"/>
+<path d="M112 78 L134 68 L127 82 L140 88 L114 88 Z" fill="#C79A3B"/>
+<path d="M46 172 L154 172 L154 186 L46 186 Z" fill="#C79A3B"/>
+<path d="M62 96 Q34 108 30 158 Q28 194 52 202 Q74 196 72 164 L76 122 Z" fill="#8A5A2B"/>
+<rect x="31" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="54" cy="201" r="19" fill="#C9A66B"/>
+<path d="M138 96 Q166 108 170 158 Q172 194 148 202 Q126 196 128 164 L124 122 Z" fill="#8A5A2B"/>
+<rect x="129" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="146" cy="201" r="19" fill="#C9A66B"/>
+<path d="M68 190 L62 236 L88 240 L92 190 Z" fill="#3B322A"/>
+<path d="M108 190 L112 240 L138 236 L132 190 Z" fill="#3B322A"/>
+<path d="M58 236 L90 236 L94 248 L56 248 Z" fill="#23282E"/>
+<path d="M110 236 L142 236 L146 248 L112 248 Z" fill="#23282E"/>
+</g><g class="col">
+<path d="M38 128 Q44 82 80 72 Q100 66 120 72 Q156 82 162 128 L158 176 Q142 194 100 194 Q58 194 42 176 Z" fill="#8A5A2B"/>
+<path d="M46 120 Q54 88 86 80 L96 96 Q70 100 62 128 Z" fill="#C9A66B"/>
+<path d="M154 120 Q146 88 114 80 L104 96 Q130 100 138 128 Z" fill="#C9A66B"/>
+<path d="M64 130 L136 130 L130 170 L70 170 Z" fill="#3B322A"/>
+<circle cx="100" cy="90" r="14" fill="#C9A66B"/>
+<path d="M86 84 Q98 70 116 76 L118 86 Q102 80 88 92 Z" fill="#C79A3B"/>
+<path d="M112 78 L134 68 L127 82 L140 88 L114 88 Z" fill="#C79A3B"/>
+<path d="M46 172 L154 172 L154 186 L46 186 Z" fill="#C79A3B"/>
+<path d="M62 96 Q34 108 30 158 Q28 194 52 202 Q74 196 72 164 L76 122 Z" fill="#8A5A2B"/>
+<rect x="31" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="54" cy="201" r="19" fill="#C9A66B"/>
+<path d="M138 96 Q166 108 170 158 Q172 194 148 202 Q126 196 128 164 L124 122 Z" fill="#8A5A2B"/>
+<rect x="129" y="156" width="40" height="12" fill="#5B6670"/>
+<circle cx="146" cy="201" r="19" fill="#C9A66B"/>
+<path d="M68 190 L62 236 L88 240 L92 190 Z" fill="#3B322A"/>
+<path d="M108 190 L112 240 L138 236 L132 190 Z" fill="#3B322A"/>
+<path d="M58 236 L90 236 L94 248 L56 248 Z" fill="#23282E"/>
+<path d="M110 236 L142 236 L146 248 L112 248 Z" fill="#23282E"/>
+</g></svg></div>
+          </div>
+          <div class="cid">CH-1-E01（待 01 定）</div>
+          <div class="cname">黄巾力士（精英）</div>
+          <div class="crole">慢速强敌 / 冲撞·震地 · <span>1.45× 宽体（低重心）</span></div>
+          <ul class="keys"><li>山形巨肩背，小头陷肩</li><li>粗臂垂拳，腕部冷铁环</li><li>短粗腿+宽脚，低重心</li></ul>
+          <div class="cchips"><span class="cchip">#C79A3B 头巾/腰巾</span><span class="cchip">#8A5A2B 躯干</span><span class="cchip">#C9A66B 臂/肩亮面</span><span class="cchip">#5B6670 臂环</span><span class="cchip">#23282E 轮廓</span></div>
+          <div class="anim"><b>动画：</b>共享底色：idle / walk / hit / death；charge_windup / charge / ground_slam / hard_stagger（原排期）</div>
+          <div class="read">1-2 校场唯一精英；山形巨肩/粗臂/高体量，与盾卒的人形大盾正面完全分层。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<path d="M72 102 Q40 130 34 164 L44 166 Q52 138 78 116 Z" fill="#C79A3B"/>
+<path d="M128 100 Q162 130 170 166 L160 168 Q152 138 122 114 Z" fill="#C79A3B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M72 86 Q100 76 128 86 L142 132 L150 192 L126 206 L114 168 L86 168 L74 206 L50 192 L58 132 Z" fill="#C9A66B"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M62 110 L48 144 L60 162 L78 150 L76 106 Z" fill="#C9A66B"/>
+<path d="M54 146 L66 160 L76 150 L64 138 Z" fill="#2A2340"/>
+<path d="M134 104 L150 138 L138 148 L124 114 Z" fill="#C9A66B"/>
+<circle cx="146" cy="142" r="6" fill="#C9A66B"/>
+<path d="M138 138 L168 60 L176 64 L148 146 Z" fill="#E8E1D0"/>
+<path d="M142 140 L170 68 L173 70 L146 143 Z" fill="#8C8F8A"/>
+<path d="M136 136 L152 146 L148 154 L132 144 Z" fill="#2A2340"/>
+<path d="M138 146 Q128 168 134 186 L140 184 Q136 168 144 150 Z" fill="#C79A3B"/>
+<path d="M54 192 L44 246 L72 246 L84 228 L100 246 L116 246 L128 228 L140 246 L158 246 L146 192 L126 204 L114 178 L86 178 L74 204 Z" fill="#C9A66B"/>
+<path d="M50 236 L74 226 L84 228 L72 246 L44 246 Z" fill="#8A5A2B"/>
+<path d="M156 236 L132 226 L126 204 L146 192 L158 246 Z" fill="#8A5A2B"/>
+<path d="M84 180 L100 232 L116 180 Z" fill="#C79A3B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<path d="M72 102 Q40 130 34 164 L44 166 Q52 138 78 116 Z" fill="#C79A3B"/>
+<path d="M128 100 Q162 130 170 166 L160 168 Q152 138 122 114 Z" fill="#C79A3B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M72 86 Q100 76 128 86 L142 132 L150 192 L126 206 L114 168 L86 168 L74 206 L50 192 L58 132 Z" fill="#C9A66B"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M62 110 L48 144 L60 162 L78 150 L76 106 Z" fill="#C9A66B"/>
+<path d="M54 146 L66 160 L76 150 L64 138 Z" fill="#2A2340"/>
+<path d="M134 104 L150 138 L138 148 L124 114 Z" fill="#C9A66B"/>
+<circle cx="146" cy="142" r="6" fill="#C9A66B"/>
+<path d="M138 138 L168 60 L176 64 L148 146 Z" fill="#E8E1D0"/>
+<path d="M142 140 L170 68 L173 70 L146 143 Z" fill="#8C8F8A"/>
+<path d="M136 136 L152 146 L148 154 L132 144 Z" fill="#2A2340"/>
+<path d="M138 146 Q128 168 134 186 L140 184 Q136 168 144 150 Z" fill="#C79A3B"/>
+<path d="M54 192 L44 246 L72 246 L84 228 L100 246 L116 246 L128 228 L140 246 L158 246 L146 192 L126 204 L114 178 L86 178 L74 204 Z" fill="#C9A66B"/>
+<path d="M50 236 L74 226 L84 228 L72 246 L44 246 Z" fill="#8A5A2B"/>
+<path d="M156 236 L132 226 L126 204 L146 192 L158 246 Z" fill="#8A5A2B"/>
+<path d="M84 180 L100 232 L116 180 Z" fill="#C79A3B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<path d="M72 102 Q40 130 34 164 L44 166 Q52 138 78 116 Z" fill="#C79A3B"/>
+<path d="M128 100 Q162 130 170 166 L160 168 Q152 138 122 114 Z" fill="#C79A3B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M72 86 Q100 76 128 86 L142 132 L150 192 L126 206 L114 168 L86 168 L74 206 L50 192 L58 132 Z" fill="#C9A66B"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M62 110 L48 144 L60 162 L78 150 L76 106 Z" fill="#C9A66B"/>
+<path d="M54 146 L66 160 L76 150 L64 138 Z" fill="#2A2340"/>
+<path d="M134 104 L150 138 L138 148 L124 114 Z" fill="#C9A66B"/>
+<circle cx="146" cy="142" r="6" fill="#C9A66B"/>
+<path d="M138 138 L168 60 L176 64 L148 146 Z" fill="#E8E1D0"/>
+<path d="M142 140 L170 68 L173 70 L146 143 Z" fill="#8C8F8A"/>
+<path d="M136 136 L152 146 L148 154 L132 144 Z" fill="#2A2340"/>
+<path d="M138 146 Q128 168 134 186 L140 184 Q136 168 144 150 Z" fill="#C79A3B"/>
+<path d="M54 192 L44 246 L72 246 L84 228 L100 246 L116 246 L128 228 L140 246 L158 246 L146 192 L126 204 L114 178 L86 178 L74 204 Z" fill="#C9A66B"/>
+<path d="M50 236 L74 226 L84 228 L72 246 L44 246 Z" fill="#8A5A2B"/>
+<path d="M156 236 L132 226 L126 204 L146 192 L158 246 Z" fill="#8A5A2B"/>
+<path d="M84 180 L100 232 L116 180 Z" fill="#C79A3B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+</g><g class="col">
+<path d="M72 102 Q40 130 34 164 L44 166 Q52 138 78 116 Z" fill="#C79A3B"/>
+<path d="M128 100 Q162 130 170 166 L160 168 Q152 138 122 114 Z" fill="#C79A3B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M72 86 Q100 76 128 86 L142 132 L150 192 L126 206 L114 168 L86 168 L74 206 L50 192 L58 132 Z" fill="#C9A66B"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M62 110 L48 144 L60 162 L78 150 L76 106 Z" fill="#C9A66B"/>
+<path d="M54 146 L66 160 L76 150 L64 138 Z" fill="#2A2340"/>
+<path d="M134 104 L150 138 L138 148 L124 114 Z" fill="#C9A66B"/>
+<circle cx="146" cy="142" r="6" fill="#C9A66B"/>
+<path d="M138 138 L168 60 L176 64 L148 146 Z" fill="#E8E1D0"/>
+<path d="M142 140 L170 68 L173 70 L146 143 Z" fill="#8C8F8A"/>
+<path d="M136 136 L152 146 L148 154 L132 144 Z" fill="#2A2340"/>
+<path d="M138 146 Q128 168 134 186 L140 184 Q136 168 144 150 Z" fill="#C79A3B"/>
+<path d="M54 192 L44 246 L72 246 L84 228 L100 246 L116 246 L128 228 L140 246 L158 246 L146 192 L126 204 L114 178 L86 178 L74 204 Z" fill="#C9A66B"/>
+<path d="M50 236 L74 226 L84 228 L72 246 L44 246 Z" fill="#8A5A2B"/>
+<path d="M156 236 L132 226 L126 204 L146 192 L158 246 Z" fill="#8A5A2B"/>
+<path d="M84 180 L100 232 L116 180 Z" fill="#C79A3B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+</g></svg></div>
+          </div>
+          <div class="cid">CH-1-B01 · P1</div>
+          <div class="cname">张角 · 第一阶段</div>
+          <div class="crole">100–70%（600→420） · <span>Boss 体量（高冠宽袍）</span></div>
+          <ul class="keys"><li>高道冠+横冠梁+两侧飘带</li><li>完整黄袍、宽袖</li><li>直符剑斜举，剑格/穗分开</li></ul>
+          <div class="cchips"><span class="cchip">#C9A66B 黄袍亮</span><span class="cchip">#C79A3B 袍中</span><span class="cchip">#2A2340 深靛内衬</span><span class="cchip">#E8E1D0 符剑/符</span><span class="cchip">#23282E 轮廓</span></div>
+          <div class="anim"><b>动画：</b>idle_p1 / combo_3 / summon_2 / hit（沿用 v0.4）</div>
+          <div class="read">冠+长剑+宽袍飘带；与妖术师明确分层；P1 首次收刀后召唤散兵×2，不改召唤兵种。</div>
+        </div>
+        <div class="ccard card">
+          <div class="ctop">
+            <div class="silbox"><svg class="" viewBox="0 0 200 260" width="82" height="106"><g class="sil">
+<path d="M72 86 Q100 76 128 86 L170 116 Q174 134 166 152 L144 170 L122 142 L124 104 L120 164 L80 164 L78 104 L76 142 L58 170 L36 152 Q28 134 32 116 Z" fill="#C9A66B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<path d="M70 54 L58 48 L66 60 L54 66 L74 66 Z" fill="#C79A3B"/>
+<path d="M130 54 L142 48 L134 60 L146 66 L126 66 Z" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M38 130 L52 166 L70 158 L64 124 Z" fill="#C79A3B"/>
+<circle cx="46" cy="162" r="6" fill="#C9A66B"/>
+<path d="M162 130 L150 164 L136 154 L142 122 Z" fill="#C79A3B"/>
+<circle cx="154" cy="160" r="6" fill="#C9A66B"/>
+<path d="M152 136 L178 50 L188 54 L162 144 Z" fill="#E8E1D0"/>
+<path d="M156 139 L181 57 L184 59 L160 142 Z" fill="#8C8F8A"/>
+<path d="M150 134 L166 144 L162 152 L146 142 Z" fill="#2A2340"/>
+<path d="M152 144 Q142 168 148 188 L154 186 Q150 168 158 148 Z" fill="#C79A3B"/>
+<path d="M64 174 L26 204 L44 214 L14 238 L58 230 L76 202 L88 182 Z" fill="#C9A66B"/>
+<path d="M136 174 L174 204 L156 214 L186 238 L142 230 L124 202 L112 182 Z" fill="#C9A66B"/>
+<path d="M84 178 L100 234 L116 178 Z" fill="#C9A66B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+<path d="M24 232 L52 226 L58 230 L14 238 Z" fill="#B9A7FF"/>
+<path d="M176 232 L148 226 L142 230 L186 238 Z" fill="#B9A7FF"/>
+<path d="M80 228 L98 228 L100 248 L76 248 Z" fill="#23282E"/>
+<path d="M104 228 L122 228 L126 248 L104 248 Z" fill="#23282E"/>
+<g transform="rotate(-38 18 86)"><rect x="12" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="15" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-16 50 46)"><rect x="44" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="47" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(16 150 46)"><rect x="144" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="147" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(38 182 86)"><rect x="176" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="179" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(72 186 154)"><rect x="180" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="183" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-72 14 154)"><rect x="8" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="11" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+</g></svg><div class="minirow"><span>25%</span><svg class="" viewBox="0 0 200 260" width="20" height="26"><g class="sil">
+<path d="M72 86 Q100 76 128 86 L170 116 Q174 134 166 152 L144 170 L122 142 L124 104 L120 164 L80 164 L78 104 L76 142 L58 170 L36 152 Q28 134 32 116 Z" fill="#C9A66B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<path d="M70 54 L58 48 L66 60 L54 66 L74 66 Z" fill="#C79A3B"/>
+<path d="M130 54 L142 48 L134 60 L146 66 L126 66 Z" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M38 130 L52 166 L70 158 L64 124 Z" fill="#C79A3B"/>
+<circle cx="46" cy="162" r="6" fill="#C9A66B"/>
+<path d="M162 130 L150 164 L136 154 L142 122 Z" fill="#C79A3B"/>
+<circle cx="154" cy="160" r="6" fill="#C9A66B"/>
+<path d="M152 136 L178 50 L188 54 L162 144 Z" fill="#E8E1D0"/>
+<path d="M156 139 L181 57 L184 59 L160 142 Z" fill="#8C8F8A"/>
+<path d="M150 134 L166 144 L162 152 L146 142 Z" fill="#2A2340"/>
+<path d="M152 144 Q142 168 148 188 L154 186 Q150 168 158 148 Z" fill="#C79A3B"/>
+<path d="M64 174 L26 204 L44 214 L14 238 L58 230 L76 202 L88 182 Z" fill="#C9A66B"/>
+<path d="M136 174 L174 204 L156 214 L186 238 L142 230 L124 202 L112 182 Z" fill="#C9A66B"/>
+<path d="M84 178 L100 234 L116 178 Z" fill="#C9A66B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+<path d="M24 232 L52 226 L58 230 L14 238 Z" fill="#B9A7FF"/>
+<path d="M176 232 L148 226 L142 230 L186 238 Z" fill="#B9A7FF"/>
+<path d="M80 228 L98 228 L100 248 L76 248 Z" fill="#23282E"/>
+<path d="M104 228 L122 228 L126 248 L104 248 Z" fill="#23282E"/>
+<g transform="rotate(-38 18 86)"><rect x="12" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="15" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-16 50 46)"><rect x="44" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="47" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(16 150 46)"><rect x="144" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="147" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(38 182 86)"><rect x="176" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="179" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(72 186 154)"><rect x="180" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="183" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-72 14 154)"><rect x="8" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="11" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+</g></svg></div></div>
+            <div class="colbox"><svg class="" viewBox="0 0 200 260" width="116" height="151"><g transform="translate(3,3)" class="sil">
+<path d="M72 86 Q100 76 128 86 L170 116 Q174 134 166 152 L144 170 L122 142 L124 104 L120 164 L80 164 L78 104 L76 142 L58 170 L36 152 Q28 134 32 116 Z" fill="#C9A66B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<path d="M70 54 L58 48 L66 60 L54 66 L74 66 Z" fill="#C79A3B"/>
+<path d="M130 54 L142 48 L134 60 L146 66 L126 66 Z" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M38 130 L52 166 L70 158 L64 124 Z" fill="#C79A3B"/>
+<circle cx="46" cy="162" r="6" fill="#C9A66B"/>
+<path d="M162 130 L150 164 L136 154 L142 122 Z" fill="#C79A3B"/>
+<circle cx="154" cy="160" r="6" fill="#C9A66B"/>
+<path d="M152 136 L178 50 L188 54 L162 144 Z" fill="#E8E1D0"/>
+<path d="M156 139 L181 57 L184 59 L160 142 Z" fill="#8C8F8A"/>
+<path d="M150 134 L166 144 L162 152 L146 142 Z" fill="#2A2340"/>
+<path d="M152 144 Q142 168 148 188 L154 186 Q150 168 158 148 Z" fill="#C79A3B"/>
+<path d="M64 174 L26 204 L44 214 L14 238 L58 230 L76 202 L88 182 Z" fill="#C9A66B"/>
+<path d="M136 174 L174 204 L156 214 L186 238 L142 230 L124 202 L112 182 Z" fill="#C9A66B"/>
+<path d="M84 178 L100 234 L116 178 Z" fill="#C9A66B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+<path d="M24 232 L52 226 L58 230 L14 238 Z" fill="#B9A7FF"/>
+<path d="M176 232 L148 226 L142 230 L186 238 Z" fill="#B9A7FF"/>
+<path d="M80 228 L98 228 L100 248 L76 248 Z" fill="#23282E"/>
+<path d="M104 228 L122 228 L126 248 L104 248 Z" fill="#23282E"/>
+<g transform="rotate(-38 18 86)"><rect x="12" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="15" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-16 50 46)"><rect x="44" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="47" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(16 150 46)"><rect x="144" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="147" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(38 182 86)"><rect x="176" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="179" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(72 186 154)"><rect x="180" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="183" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-72 14 154)"><rect x="8" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="11" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+</g><g class="col">
+<path d="M72 86 Q100 76 128 86 L170 116 Q174 134 166 152 L144 170 L122 142 L124 104 L120 164 L80 164 L78 104 L76 142 L58 170 L36 152 Q28 134 32 116 Z" fill="#C9A66B"/>
+<path d="M86 54 Q100 30 114 54 Z" fill="#C9A66B"/>
+<rect x="79" y="51" width="42" height="7" fill="#C79A3B"/>
+<path d="M70 54 L58 48 L66 60 L54 66 L74 66 Z" fill="#C79A3B"/>
+<path d="M130 54 L142 48 L134 60 L146 66 L126 66 Z" fill="#C79A3B"/>
+<circle cx="100" cy="70" r="13" fill="#C9A66B"/>
+<path d="M87 60 Q100 54 113 60 L112 68 Q100 62 88 68 Z" fill="#23282E"/>
+<path d="M93 80 L100 106 L107 80 Z" fill="#23282E"/>
+<path d="M86 90 L114 90 L120 164 L80 164 Z" fill="#C79A3B"/>
+<path d="M94 92 L100 152 L106 92 Z" fill="#2A2340"/>
+<path d="M78 160 L122 160 L124 172 L76 172 Z" fill="#2A2340"/>
+<path d="M38 130 L52 166 L70 158 L64 124 Z" fill="#C79A3B"/>
+<circle cx="46" cy="162" r="6" fill="#C9A66B"/>
+<path d="M162 130 L150 164 L136 154 L142 122 Z" fill="#C79A3B"/>
+<circle cx="154" cy="160" r="6" fill="#C9A66B"/>
+<path d="M152 136 L178 50 L188 54 L162 144 Z" fill="#E8E1D0"/>
+<path d="M156 139 L181 57 L184 59 L160 142 Z" fill="#8C8F8A"/>
+<path d="M150 134 L166 144 L162 152 L146 142 Z" fill="#2A2340"/>
+<path d="M152 144 Q142 168 148 188 L154 186 Q150 168 158 148 Z" fill="#C79A3B"/>
+<path d="M64 174 L26 204 L44 214 L14 238 L58 230 L76 202 L88 182 Z" fill="#C9A66B"/>
+<path d="M136 174 L174 204 L156 214 L186 238 L142 230 L124 202 L112 182 Z" fill="#C9A66B"/>
+<path d="M84 178 L100 234 L116 178 Z" fill="#C9A66B"/>
+<path d="M92 182 L100 214 L108 182 Z" fill="#2A2340"/>
+<path d="M24 232 L52 226 L58 230 L14 238 Z" fill="#B9A7FF"/>
+<path d="M176 232 L148 226 L142 230 L186 238 Z" fill="#B9A7FF"/>
+<path d="M80 228 L98 228 L100 248 L76 248 Z" fill="#23282E"/>
+<path d="M104 228 L122 228 L126 248 L104 248 Z" fill="#23282E"/>
+<g transform="rotate(-38 18 86)"><rect x="12" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="15" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-16 50 46)"><rect x="44" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="47" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(16 150 46)"><rect x="144" y="37" width="12" height="18" fill="#E8E1D0"/><rect x="147" y="41" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(38 182 86)"><rect x="176" y="77" width="12" height="18" fill="#E8E1D0"/><rect x="179" y="81" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(72 186 154)"><rect x="180" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="183" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+<g transform="rotate(-72 14 154)"><rect x="8" y="145" width="12" height="18" fill="#E8E1D0"/><rect x="11" y="149" width="6" height="3" fill="#B9A7FF"/></g>
+</g></svg></div>
+          </div>
+          <div class="cid">CH-1-B01 · P2</div>
+          <div class="cname">张角 · 第二阶段</div>
+          <div class="crole">70–0%（420→0） · <span>Boss 体量（袍角上扬）</span></div>
+          <ul class="keys"><li>袍角上扬、下摆离地</li><li>六张雷符环绕成环</li><li>剪影完整；雷甲不画护甲</li></ul>
+          <div class="cchips"><span class="cchip">#C9A66B 黄袍</span><span class="cchip">#C79A3B 袍中</span><span class="cchip">#2A2340 内衬</span><span class="cchip">#E8E1D0 雷符</span><span class="cchip">#B9A7FF 仅符边少量</span></div>
+          <div class="anim"><b>动画：</b>idle_p2 / thunder_3 / shockwave / exhausted / hit / ram_break / defeat_kneel（沿用 v0.4）</div>
+          <div class="read">雷甲 = 数值/防御状态（P2 全程 90% 减伤），不单做造型/动画；必须明确 2.0s 力竭/可踩头窗口；不做 P3。</div>
+        </div></div>
+
+      <div class="sec-title"><span class="num">C</span>能力与区段可读性（01 裁定 + 追加签核 / 02 v0.2 · 美术候选） <span class="note">只列美术读法与边界，不改关卡数值/摆位；所有几何高度与最终构图待 03/partner 冻结</span></div>
+      <table class="tbl">
+        <thead><tr><th style="width:118px">区段</th><th style="width:165px">能力 / 教学任务</th><th>敌人与可读性要点（v0.5 候选）</th><th style="width:270px">美术边界 / 待定</th></tr></thead>
+        <tbody><tr><td class="tloc">1-1 A1</td><td>移动 / 轻击教学</td><td>散兵×2 站桩；不新增兵种，保持首遇最简单。</td><td class="tnote">首遇不堆新兵</td></tr><tr><td class="tloc">1-1 A2 第二波</td><td>重击 / 4 连段破盾</td><td>1 盾卒 + 1 散兵（总数仍 6，非 2 盾）；盾面+短兵一眼可读；普通重击/连段可解，不依赖倒转。</td><td class="tnote">高台几何未冻结；仅出角色候选</td></tr><tr><td class="tloc">1-2 B1 0–4 屏</td><td>解锁 → 翻转过刺</td><td>0–2 屏散兵×3；2–4 屏地刺带无敌人、不边躲刺边打新怪。</td><td class="tnote">栈道/地刺/天花板几何待 03</td></tr><tr><td class="tloc">1-2 B1 4–5 屏</td><td>倒转踩敌教学</td><td>散兵×2 + 弓手×2；1-2 弓手共 3（寨门 2 + 营寨 1），总数 12 已锁；指定 1 只教学散兵先出现；不首次加盾卒/钩镰手。</td><td class="tnote">不锁门楼/平台高度；头顶留空</td></tr><tr><td class="tloc">1-2 B2 营内</td><td>能力迁移</td><td>2 盾卒 + 1 散兵 + 1 弓手（总数仍 4；营寨弓手 1 名）；盾卒在前、弓手在后，重击破盾或绕盾踩弓手。</td><td class="tnote">粮车/低平台几何未冻结</td></tr><tr><td class="tloc">1-2 校场</td><td>精英破法</td><td>力士×1；不加新兵；E01 山形巨肩/硬直窗口与盾卒明确分层。</td><td class="tnote">不加新兵</td></tr><tr><td class="tloc">1-3 C1 0–2 屏</td><td>威胁分析起步</td><td>1 钩镰手替换 1 散兵（总数仍 5）；仅此 1 次首登，不在 2–4/4–5 复现；只考短跳/上勾，地面可解，不要求倒转。</td><td class="tnote">断墙高度未冻结；不做第二硬门槛</td></tr><tr><td class="tloc">1-3 C1 2–4 屏</td><td>先远程 / 先妖术师</td><td>妖术师×1 + 散兵×2 + 盾卒×1（02 v0.2 建议，总数仍 4；待内容冻结）；钩镰手不复现；不把三新功能塞满。</td><td class="tnote">瞬移落点须地面可达</td></tr><tr><td class="tloc">1-3 C1 4–5 屏</td><td>唯一硬屋顶缺口 + 自愿收益</td><td>保持弓手+妖术师+散兵，不首次加新兵；屋顶/横梁/断口只作未冻结方向，不定最终几何。</td><td class="tnote">584px 缺口待 partner 验证；不写强制切后排</td></tr><tr><td class="tloc">1-3 C2 / 1-Boss</td><td>喘息 / Boss P1–P2</td><td>C2 弱散兵×2 不加新兵；Boss P1 召散兵×2、P2 不加杂兵；雷甲不单画甲、不做独立破防条。</td><td class="tnote">Boss 横梁/作战盒几何待 03</td></tr></tbody>
+      </table>
+
+      <div class="sec-title"><span class="num">D</span>复用、区分与回退 <span class="note">复用基础骨架/部件控制美术量；不靠换色；新兵种失败可单槽回退或回 P0 v0.4</span></div>
+      <div class="reusegrid">
+      <div class="reusecard"><b>共享骨架/部件（控制美术量）：</b>盾卒复用散兵腿/躯干底稿 + 正面大盾/短兵换件；钩镰手复用弓手/散兵小体型基底 + 细腿/斜长钩枪换件。两者共用 16 色、通用受击闪白、尘土与基础动作节奏，不另造高大专属骨架；新增动作只做与职能强绑定的举盾格挡/盾撞/破盾硬直、短跳换位/横扫/上勾。</div>
+      <div class="reusecard"><b>不靠换色 / 易混对：</b>盾卒→正面大盾平面+短兵，不是小号力士；钩镰手→细腿短跳+斜长钩枪，不是第二张弓/第二个散兵；M03 尖帽 vs B01 高冠继续按“九节杖+浮符+瘦袍”对“冠梁+符剑+宽袍飘带”区分。</div>
+      <div class="reusecard"><b>回退与边界：</b>首批仅盾卒、钩镰手；不使用斥候/符火/符甲尉。钩镰手 25% 不过可先简化钩形或后置（A-R02）；1-1 盾卒拖慢教学则改 1-2 B2 首登（A-R03）；整包可回 P0 v0.4（A-R06）。不锁最终风格、不碰 lab/pixel05、不跑真机/商店。</div>
+    </div>
+
+      <footer class="docfoot"><span>依据：01 裁定 v0.1（含追加签核） · 02 扩充草案 v0.2 / 03 对位审查 v0.2 · 美术裁定 v0.4（保留） · 默认口径 v0.2</span><span>08-美术 / P0 评审包 v0.5.1-02 · Q2 候选（T1–T6 未执行/未通过）· 不作最终风格锁定</span></footer>
+    </div></body></html>

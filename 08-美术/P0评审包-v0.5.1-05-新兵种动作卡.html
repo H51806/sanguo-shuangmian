@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#101216;}
+body{font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;color:#E8E1D0;-webkit-font-smoothing:antialiased;}
+.page{width:1600px;height:1680px;padding:34px 40px 26px;background:#14161A;position:relative;overflow:hidden;}
+.page:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#1b1e23 1px,transparent 1px),linear-gradient(90deg,#1b1e23 1px,transparent 1px);background-size:40px 40px;opacity:.35;pointer-events:none;}
+.page>*{position:relative;}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #C9A66B;padding-bottom:14px;margin-bottom:18px;}
+.eyebrow{font-size:14px;letter-spacing:2px;color:#C9A66B;font-weight:700;margin-bottom:6px;}
+h1{font-family:'SimSun','Songti SC','Noto Serif SC',serif;font-size:46px;line-height:1.05;margin:0 0 8px;letter-spacing:2px;color:#F3EDDD;}
+.sub{font-size:15px;color:#AFA895;letter-spacing:.5px;}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:630px;}
+.chip{font-size:13px;padding:5px 10px;border:1px solid #4a4d52;background:#1D2025;color:#D9D2BF;border-radius:2px;white-space:nowrap;}
+.chip.gold{border-color:#8A733F;color:#E5C98A;}
+.chip.red{border-color:#7A332B;color:#E38B7D;}
+.chip.violet{border-color:#5A4F88;color:#C9BBFF;}
+.statusbar{margin:0 0 12px;padding:8px 11px;border:1px solid #8A733F;background:#221F19;color:#E5C98A;font-size:12px;line-height:1.5;font-weight:700;}
+.sec-title{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;color:#F3EDDD;margin:16px 0 10px;letter-spacing:1px;}
+.sec-title .num{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;background:#C9A66B;color:#17191d;font-size:13px;font-weight:900;flex:0 0 auto;}
+.sec-title .note{font-size:12px;font-weight:400;color:#9C9685;margin-left:auto;letter-spacing:0;text-align:right;}
+.card{background:#1C1F24;border:1px solid #34383E;border-radius:3px;}
+.common{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:8px;}
+.cbox{padding:9px 11px;font-size:11.2px;line-height:1.52;color:#BDB6A4;min-height:94px;}
+.cbox b{display:block;color:#E9C98B;font-size:12px;margin-bottom:4px;}
+.unit{display:grid;grid-template-columns:500px 1fr;gap:12px;margin-bottom:8px;}
+.visual{padding:9px;background:#1C1F24;}
+.visual svg{display:block;border:1px solid #2c3036;}
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;}
+.feat{padding:8px 10px;background:#1C1F24;border:1px solid #34383E;font-size:11.4px;line-height:1.45;color:#BDB6A4;}
+.feat b{color:#E9C98B;}
+.warn{border-color:#6b3a31;background:#211918;color:#D99284;}
+.warn b{color:#E38B7D;}
+.tbl{width:100%;border-collapse:collapse;font-size:11px;background:#1C1F24;border:1px solid #34383E;table-layout:fixed;}
+.tbl th{background:#24282E;color:#E9C98B;text-align:left;padding:6px 8px;font-size:11.5px;border-bottom:1px solid #3b3f45;}
+.tbl td{padding:6px 8px;border-bottom:1px solid #2c3036;color:#C8C0AE;line-height:1.42;vertical-align:top;}
+.tbl tr:last-child td{border-bottom:none;}
+.st{font-weight:800;color:#F0E7D2;}
+.time{color:#E9C98B;font-weight:700;}
+.bad{color:#D99284;}
+.endgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.endbox{padding:9px 11px;font-size:11.4px;line-height:1.5;color:#BDB6A4;min-height:112px;}
+.endbox b{display:block;color:#E9C98B;font-size:12px;margin-bottom:4px;}
+.footnote{margin-top:9px;padding:7px 10px;border:1px solid #34383E;background:#17191D;color:#9C9685;font-size:11px;line-height:1.45;}
+footer.docfoot{margin-top:12px;border-top:1px solid #34383E;padding-top:9px;display:flex;justify-content:space-between;font-size:12px;color:#827D6E;letter-spacing:.4px;}
+</style></head><body>
+<div class="page">
+  <div class="top">
+    <div>
+      <div class="eyebrow">三国·无跃 / 第 1 章 DEMO · P0 评审包 v0.5.1-05</div>
+      <h1>新兵种最小动作卡 v0.5.1</h1>
+      <div class="sub">盾卒 / 钩镰手 · 纸面动作卡 · 48×96 占位不变 · 帧数待 03/partner · 2026-12-18 · 08 美术</div>
+    </div>
+    <div class="chips">
+      <span class="chip gold">Q2 纸面动作卡</span><span class="chip">仅盾卒 / 钩镰手</span>
+      <span class="chip red">临时值非实测</span><span class="chip">场景几何未冻结</span>
+      <span class="chip violet">不新增大幅立绘</span>
+    </div>
+  </div>
+
+  <div class="statusbar">依据：01 裁定 v0.1（含 2026-12-17 追加签核）· 02 兵种扩充草案 v0.2 · 03 对位审查 v0.2。本页只把已给临时数值转成美术状态、预警与可读性读法；帧数、碰撞盒、受击盒、平台高度与最终站位待 03/partner，不把纸面值写成试玩/实机 PASS。</div>
+
+  <div class="sec-title"><span class="num">A</span>共同制作边界 <span class="note">先守住四类边界；任何一项越界，回退到纸面/占位，不用半成品补数量</span></div>
+  <div class="common">
+    <div class="cbox card"><b>占位 / 尺寸</b>盾卒、钩镰手均沿用 D11 小怪 <b>48×96 占位</b>；盾牌只加宽视觉轮廓、不改碰撞体；钩镰手视觉约 0.85×，仍用 48×96 占位。0 张大幅立绘；图鉴小图标可选，不占本轮 P0。</div>
+    <div class="cbox card"><b>复用骨架 / 部件</b>盾卒复用散兵腿/躯干底稿 + 正面大盾/短兵换件；钩镰手复用弓手/散兵小体型基底 + 细腿/斜长钩枪换件。idle / walk / hit / death 优先复用，只为职能强绑定动作新增关键姿态。</div>
+    <div class="cbox card"><b>纸面值 / 非实测</b>盾卒 HP30、盾撞 0.7s 预警 / 2.4s 冷却、重击 25 破盾 + 1.2s 硬直；钩镰手 HP18、短跳/后撤 0.6s 前摇、横扫/上勾 0.6s 预警、3.2s 冷却。均为 02 v0.2 试玩前临时值。</div>
+    <div class="cbox card"><b>颜色 / 轮廓线</b>共用 16 色与局部暗侧压线；2 号只放底边、右侧背光边、暗缝、脚底，不整圈包框。警示红只给预警，机会金只给破防/窗口/交互，不用于普通服装或武器。</div>
+  </div>
+
+  <div class="sec-title"><span class="num">B</span>盾卒 · 最小动作卡 <span class="note">纸面临时口径：HP30 · 盾撞 0.7s 预警 / 2.4s 冷却 · 重击 25 破盾硬直 1.2s · 踩头 20 · 本场破盾后不再举盾</span></div>
+  <div class="unit">
+    <div class="visual card">
+      <svg viewBox="0 0 480 132" width="480" height="132">
+        <rect width="480" height="132" fill="#CFC5AD"/>
+        <rect x="10" y="8" width="142" height="116" fill="none" stroke="#8E846F" stroke-width="1"/>
+        <rect x="169" y="8" width="142" height="116" fill="none" stroke="#8E846F" stroke-width="1"/>
+        <rect x="328" y="8" width="142" height="116" fill="none" stroke="#8E846F" stroke-width="1"/>
+        <rect x="55" y="24" width="58" height="80" rx="6" fill="#5B6670" stroke="#25282C" stroke-width="3"/>
+        <rect x="67" y="36" width="34" height="56" fill="#8A5A2B"/>
+        <line x1="84" y1="36" x2="84" y2="92" stroke="#3B322A" stroke-width="3"/>
+        <path d="M115 56 H138" stroke="#C9A66B" stroke-width="4"/><path d="M138 48 L148 56 L138 64 Z" fill="#5B6670" stroke="#25282C" stroke-width="2"/>
+        <text x="81" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B322A">正面 · 盾面竖立</text>
+        <g transform="rotate(-8 238 64)">
+          <rect x="211" y="26" width="54" height="76" rx="6" fill="#5B6670" stroke="#25282C" stroke-width="3"/>
+          <rect x="222" y="37" width="32" height="54" fill="#8A5A2B"/>
+        </g>
+        <circle cx="276" cy="47" r="11" fill="#C9A66B" stroke="#25282C" stroke-width="2"/><rect x="267" y="43" width="18" height="5" fill="#8A5A2B"/>
+        <path d="M269 60 L287 60 L283 88 L273 88 Z" fill="#8A5A2B" stroke="#25282C" stroke-width="2"/>
+        <text x="240" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B322A">侧后 · 背后无盾</text>
+        <g transform="rotate(15 400 65)">
+          <rect x="373" y="28" width="54" height="74" rx="6" fill="#5B6670" stroke="#25282C" stroke-width="3"/>
+          <rect x="384" y="39" width="32" height="52" fill="#8A5A2B"/>
+        </g>
+        <path d="M450 44 L457 52 L450 60 L443 52 Z" fill="#F0C24B"/><path d="M463 62 L470 54 M464 36 L471 43" stroke="#F0C24B" stroke-width="3"/>
+        <path d="M410 108 V118 M404 113 L410 119 L416 113" stroke="#C0392B" stroke-width="3" fill="none"/>
+        <text x="399" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B322A">破盾 · 盾下沉</text>
+      </svg>
+    </div>
+    <div class="features">
+      <div class="feat card"><b>一眼读成“人形屏障”</b>一人高大盾形成竖直正面；短兵从盾侧探出；背后无盾，能看出可绕侧/绕背。</div>
+      <div class="feat card"><b>正 / 背与格挡 / 破盾分层</b>盾面朝向决定正面；格挡用盾面短后挫 + 火花形状；破盾用盾下沉/外偏 + 身体暴露，不只换色。</div>
+      <div class="feat card"><b>与力士不混</b>盾卒是“人体比例的大盾正面”，不是山形巨肩；不加霸体、不加独立护甲条。</div>
+      <div class="feat warn card"><b>禁止项</b>不整圈 2 号包框；不新增“盾甲形态”；不做长时间格挡演出；不要求 1-1 依赖天地倒转。</div>
+    </div>
+  </div>
+  <table class="tbl">
+    <thead><tr><th style="width:118px">状态</th><th style="width:220px">进入 / 退出</th><th style="width:190px">纸面时长 / 预警</th><th>玩家先看见什么（美术读法）</th><th style="width:365px">复用 / 禁止</th></tr></thead>
+    <tbody>
+      <tr><td class="st">待机 / 推进</td><td>默认待机；进入攻击范围或离开区段切换</td><td class="time">循环；慢步推进</td><td>面向玩家、盾面朝前；慢速一停一进，不追出区段、不跳台；头藏在盾后但黄巾要露出。</td><td>复用散兵躯干/腿；不跳台、不无限追击</td></tr>
+      <tr><td class="st">举盾 / 转向</td><td>玩家越过侧方或停步时进入；离开/受击/出招退出</td><td class="time">转向约 0.6s</td><td>盾面朝向就是正面；肩线平、背后无盾；转向延迟给绕侧/绕背窗口，不是瞬间翻面。</td><td>盾牌独立换件；不把小头完全遮没；朝向必须靠轮廓可读</td></tr>
+      <tr><td class="st">格挡轻击</td><td>正面受到轻击时触发</td><td>即时反馈，不进入长硬直</td><td>盾面小幅后挫 + 火花形状；不扣血、仍计 4 连段进度；玩家能从盾面反馈读出“轻击无效”。</td><td>只做短反馈；禁止新增护甲条/整屏闪白；连续轻击不能磨死</td></tr>
+      <tr><td class="st">盾撞</td><td>冷却结束且正面近距进入；挥出或被断退出</td><td class="time">0.7s 预警 / 2.4s 冷却；短距</td><td>举盾后压低重心 + 红色方向条/箭头双编码；命中 1 心、不连击；预警期给后撤/跳跃/倒转窗口。</td><td>复用盾牌换件；命中前被重击或 4 连段收尾打断 → 直接进破盾硬直</td></tr>
+      <tr><td class="st">破盾硬直</td><td>正面重击、4 连段收尾或上方踩头进入；硬直结束退出</td><td class="time">1.2s；重击 25 / 踩头 20</td><td>盾牌下沉/外偏 + 身体前倾暴露；只在本场失效、不反复举盾；破盾后吃全额伤害，机会金只作提示。</td><td>不另画“破甲形态”；破盾后补 1 轻击可杀；不加独立破防条</td></tr>
+      <tr><td class="st">受击 / 死亡</td><td>HP 归零死亡；背击常规受击；破盾后普通受击</td><td>沿用散兵节奏</td><td>背击不触发盾，背后与侧面必须清楚；盾卒不是霸体精英，不拖长死亡演出。</td><td>复用散兵 hit/death；不做专属长演出</td></tr>
+    </tbody>
+  </table>
+
+  <div class="sec-title"><span class="num">C</span>钩镰手 · 最小动作卡 <span class="note">纸面临时口径：HP18 · 短跳/后撤 0.6s 前摇 · 横扫/上勾 0.6s 预警 · 3.2s 冷却 · 不强制拉下天花板</span></div>
+  <div class="unit">
+    <div class="visual card">
+      <svg viewBox="0 0 480 132" width="480" height="132">
+        <rect width="480" height="132" fill="#CFC5AD"/>
+        <rect x="10" y="8" width="142" height="116" fill="none" stroke="#8E846F" stroke-width="1"/>
+        <rect x="169" y="8" width="142" height="116" fill="none" stroke="#8E846F" stroke-width="1"/>
+        <rect x="328" y="8" width="142" height="116" fill="none" stroke="#8E846F" stroke-width="1"/>
+        <g>
+          <path d="M66 98 Q92 10 132 53" fill="none" stroke="#E8E1D0" stroke-width="3" stroke-dasharray="7 5"/>
+          <path d="M126 47 L137 54 L127 61 Z" fill="#3B322A"/>
+          <path d="M44 93 L56 74 L69 90 L64 106 L48 106 Z" fill="#8A5A2B" stroke="#25282C" stroke-width="2"/>
+          <path d="M48 76 L55 64 L63 76" fill="#C79A3B" stroke="#25282C" stroke-width="1.5"/>
+          <path d="M68 82 L92 68 L95 72 L72 88 Z" fill="#C9A66B" stroke="#25282C" stroke-width="1.5"/>
+          <text x="81" y="121" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B322A">短跳 · 屈膝 + 断脚</text>
+        </g>
+        <g>
+          <path d="M197 88 H228 L221 108 H204 Z" fill="#8A5A2B" stroke="#25282C" stroke-width="2"/>
+          <circle cx="213" cy="78" r="10" fill="#C9A66B" stroke="#25282C" stroke-width="2"/><rect x="205" y="75" width="16" height="4" fill="#8A5A2B"/>
+          <path d="M226 91 Q261 70 295 87" fill="none" stroke="#C0392B" stroke-width="5"/>
+          <path d="M223 83 L254 78 L258 84 L227 90 Z" fill="#C9A66B" stroke="#25282C" stroke-width="1.5"/>
+          <path d="M258 84 Q281 79 305 87" fill="none" stroke="#5B6670" stroke-width="6"/>
+          <path d="M293 78 L307 87 L293 96 Z" fill="#5B6670" stroke="#25282C" stroke-width="1.5"/>
+          <text x="240" y="121" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B322A">横扫 · 水平弧 + 红预警</text>
+        </g>
+        <g>
+          <path d="M357 88 H388 L381 108 H364 Z" fill="#8A5A2B" stroke="#25282C" stroke-width="2"/>
+          <circle cx="373" cy="78" r="10" fill="#C9A66B" stroke="#25282C" stroke-width="2"/><rect x="365" y="75" width="16" height="4" fill="#8A5A2B"/>
+          <path d="M385 86 L425 25" stroke="#C9A66B" stroke-width="5"/>
+          <path d="M417 22 Q443 18 447 40 Q437 25 420 32 Q414 30 417 22 Z" fill="#5B6670" stroke="#25282C" stroke-width="1.5"/>
+          <path d="M435 55 V22 M428 30 L435 20 L442 30" stroke="#C0392B" stroke-width="3" fill="none"/>
+          <text x="399" y="121" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B322A">上勾 · 向上 + 轻击退</text>
+        </g>
+      </svg>
+    </div>
+    <div class="features">
+      <div class="feat card"><b>一眼读成“轻甲机动”</b>细长腿 + 斜长钩枪 + 低平短巾带；跳跃靠屈膝压低与脚底负形，不靠换色。</div>
+      <div class="feat card"><b>三段动作分开</b>短跳换位/后撤偏垂直位移；横扫为水平弧；上勾为向上尖形 + 警示红方向，不用同一道弧线糊三种招。</div>
+      <div class="feat card"><b>与散兵/弓手不混</b>不做第二张弓、不做第二个散兵；不追出区段、不做无限追击、不瞬移。</div>
+      <div class="feat warn card"><b>禁止项</b>不画“锁链拉下天花板”；不设强制坠落；不把平台/屋顶/横梁画成最终几何；前摇必须可被命中打断。</div>
+    </div>
+  </div>
+  <table class="tbl">
+    <thead><tr><th style="width:118px">状态</th><th style="width:220px">进入 / 退出</th><th style="width:190px">纸面时长 / 预警</th><th>玩家先看见什么（美术读法）</th><th style="width:365px">复用 / 禁止</th></tr></thead>
+    <tbody>
+      <tr><td class="st">待机 / 巡逻</td><td>默认待机；进入交战或离开区段切换</td><td class="time">循环；约 2–3 格距离</td><td>只在当前区段游走；细腿 + 斜长钩枪 + 低平短巾带是主识别；不追出区段、不无限追。</td><td>复用弓手/散兵小体型基底；不做第二张弓；不新增高度</td></tr>
+      <tr><td class="st">短跳换位</td><td>约每 3–4s 或需要拉开距离进入；落点后退出</td><td class="time">0.6s 前摇</td><td>屈膝压低 + 脚底负形 + 向上/向侧弧线；只在相邻 1–2 平台/矮墙间短跳，不瞬移、不跨段。</td><td>复用腿/躯干底稿；前摇可被任意命中打断；平台高度与落点待 03</td></tr>
+      <tr><td class="st">近身后撤</td><td>玩家贴近约 1.5 格触发；后撤完成或被打断退出</td><td class="time">0.6s 前摇</td><td>短跳后撤方向与前摇清楚；不传送、不以无敌拖时间；与攻击前摇用身体朝向和武器落位区分。</td><td>复用短跳部件；即使没有红条，也要能从姿态读出“退”</td></tr>
+      <tr><td class="st">钩镰横扫</td><td>近中距且冷却结束时进入；命中或收招后退出</td><td class="time">0.6s 预警 / 3.2s 冷却</td><td>低位横扫弧线 + 警示红只画弧/方向条；单次 1 心、不连击；预警期给后撤、跳跃或倒转窗口。</td><td>钩枪独立换件；前摇可被重击打断；不连击、不追踪</td></tr>
+      <tr><td class="st">对顶 / 上勾</td><td>玩家位于上方/前方短距且冷却结束时进入；命中或收招后退出</td><td class="time">0.6s 预警；与横扫共用约 3.2s 冷却</td><td>钩尖朝上 + 向上尖形/箭头 + 红色预警；只造成 1 心 + 轻击退，不强制拉下天花板。</td><td class="bad">不产生强制坠落；不画锁链拉人；前摇可被重击打断</td></tr>
+      <tr><td class="st">受击 / 死亡</td><td>受到轻击/重击/踩头；HP 归零死亡</td><td>HP18：2 轻击杀 / 重击 25 秒杀 / 踩头 20 秒杀</td><td>无新护甲、无免控；受击后退不拖长，死亡直接清场；不新增专属长演出。</td><td>复用 hit/death；不做专属长演出；不靠拖时间制造难度</td></tr>
+    </tbody>
+  </table>
+
+  <div class="sec-title"><span class="num">D</span>自查与回退 <span class="note">动作卡只解决“状态/预警/读法”；帧表、碰撞、命中盒与真实时长由 03/试玩关闭</span></div>
+  <div class="endgrid">
+    <div class="endbox card"><b>动作是否读得出</b>盾卒：正面/背后、格挡/破盾必须靠盾面方向与盾体位移区分，不能只换色；钩镰手：短跳/横扫/上勾必须靠身体轴线与武器弧线区分，不能共用一道弧。<br>正式盲测与 1× 读图通过前保持“未执行/未通过”。</div>
+    <div class="endbox card"><b>复用与范围</b>只保留与职能强绑定的动作：盾卒举盾/挡/盾撞/破盾；钩镰手短跳/后撤/横扫/上勾。idle、walk、hit、death 尽量复用；不加独特待机、额外 VFX、环境动效、配音或大幅立绘。</div>
+    <div class="endbox card"><b>回退顺序</b>1-1 盾卒拖慢教学 → A-R03 改 1-2 B2 首登；钩镰手 25% 盲测不过 → A-R02 先删钩镰手、保留盾卒；整包范围/质量不过 → A-R06 回 P0 v0.4；未完成项保留 Q1 占位/灰盒，不阻塞首章 Demo。</div>
+  </div>
+  <div class="footnote"><b>待 03/partner 关闭：</b>动作帧数与帧时长、状态名与切换条件、碰撞盒/受击盒、短跳落点、1-2 栈道高度、1-3 断墙与 584px 屋顶缺口、Boss 作战盒/横梁可达性；本页不写死未验证参数，也不改数值表、关卡特化或代码/关卡。</div>
+
+  <footer class="docfoot"><span>依据：01 裁定 v0.1（含追加签核） · 02 兵种扩充草案 v0.2 · 03 对位审查 v0.2 · 美术裁定 v0.4（保留） · 默认口径 v0.2</span><span>08-美术 / P0 评审包 v0.5.1-05 · Q2 纸面动作卡（未试玩/未实机）· 不作最终风格锁定</span></footer>
+</div></body></html>
