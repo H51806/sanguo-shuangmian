@@ -1,0 +1,352 @@
+{
+  "pack_id": "art-ch1-1-1-stub-v0.1",
+  "pack_name": "第1章 1-1 最小引擎占位图包",
+  "version": "v0.1",
+  "date": "2026-12-19",
+  "owner": "08 美术",
+  "ledger_id": "ART-C-001",
+  "requested_by": "01 总控派单：制作人要求用美术资源占位尝试走一下（现有 APK 只有编译导出物，不能直接接入或替换美术）",
+  "status": "stub_trial_candidate",
+  "status_note": "制作人要求的占位试跑资产；不是正式美术稿、不是最终帧表、未锁最终风格、未写 PASS",
+  "scope": "仅 1-1 桃园村：玩家 / 黄巾散兵 M01 / 黄巾盾卒 S01 各 1 张静态 idle 透明 PNG；1 张 1920x1080 场景拆为远/中/近三层占位底图",
+  "not_final": true,
+  "evidence": {
+    "actual_engine_screenshot": false,
+    "engine_screenshot_note": "无实际 Godot 场景/引擎内截图；_preview 下均为 08 离线合成预览，不是实际场景证据，不能用于写 PASS",
+    "T1_T6": "未执行",
+    "T6_in_engine_screenshot": "未执行（等首版 Demo 工程内截图）",
+    "formal_blind_test": "未执行",
+    "viewport_20_9_16_9_check": "未执行",
+    "real_device_or_store_check": "未执行（06/07 暂缓）",
+    "PASS": false,
+    "final_style_locked": false
+  },
+  "source_basis": [
+    "01 总控派单（本线程 2026-12-19 收到）：1-1 最小引擎占位图包 v0.1，只做可替换透明 PNG，不改代码/关卡/旧美术原件",
+    "01-总控/默认口径-v0.3.md D11：1 格 = 96 px；玩家碰撞 48x144；小怪 48x96；本包不改碰撞数值",
+    "08-美术/第1章demo游戏风格锁定与优化裁定-v0.4.md §2.2：16 色候选母板；警示红 #C0392B 与机会金 #F0C24B 为保留信号色",
+    "08-美术/美术实测调整留痕规范-v0.1.md：先登记台账、新版本不覆盖、未复核不写 PASS、占位不偷换",
+    "08-美术/P0评审包-v0.5.1-README.md / P0评审包-v0.5-README.md：1-1 用 M01 散兵、S01 盾卒；盾卒正面大盾 + 短兵；场景几何未冻结"
+  ],
+  "generation": {
+    "method": "08 美术用纯标准库程序按 2px 逻辑格硬边绘制（场景 960x540 逻辑格放大 2x；玩家 24x72、小怪 24x48 逻辑格放大 2x）",
+    "ai_generated": false,
+    "external_image_source": false,
+    "antialiasing": false,
+    "note": "仅为最小占位试跑；不是 P0 候选转正，不是 AI 原图，也不是正式像素资产"
+  },
+  "png_conventions": {
+    "origin": "左上角 (0,0)，x 向右、y 向下",
+    "hard_edge": true,
+    "alpha": "RGBA8 的 alpha 仅 0 或 255；透明像素 RGB 为 0,0,0",
+    "actor_facing": "right（引擎可水平翻转）",
+    "anchor_definition": "脚底中心：PNG 图片左边缘到脚底中心线的像素距离 = width/2，底边 = height；归一化为 (0.5, 1.0)"
+  },
+  "palette": {
+    "rule": "全部交付 PNG（含预览）仅使用下列 16 色候选母板；透明 alpha 不计色；不新增第 17 色",
+    "max_colors": 16,
+    "engine_assets_union_colors": [
+      "#23282E",
+      "#3B322A",
+      "#5B6670",
+      "#6B6B4A",
+      "#8A5A2B",
+      "#8C8F8A",
+      "#C79A3B",
+      "#C9A66B",
+      "#E8B4A0",
+      "#E8E1D0"
+    ],
+    "all_delivered_pngs_union_colors": [
+      "#23282E",
+      "#3B322A",
+      "#5B6670",
+      "#6B6B4A",
+      "#8A5A2B",
+      "#8C8F8A",
+      "#C79A3B",
+      "#C9A66B",
+      "#D4693B",
+      "#E8B4A0",
+      "#E8E1D0"
+    ],
+    "preview_only_extra_color": {
+      "#D4693B": "低饱和残阳橙；仅用于 _preview/1-1_stub_actors_4x_preview.png 的脚底锚点十字与层带背景，不在 3 张游戏内角色层中使用"
+    },
+    "signal_colors_reserved": {
+      "#C0392B": "警示红；本包全部 PNG 中像素数 = 0",
+      "#F0C24B": "机会金；本包全部 PNG 中像素数 = 0"
+    },
+    "colors": [
+      {"hex": "#6B6B4A", "name": "苔绿/脏绿"},
+      {"hex": "#C9A66B", "name": "土黄/旧金"},
+      {"hex": "#3B322A", "name": "炭褐"},
+      {"hex": "#E8B4A0", "name": "桃粉"},
+      {"hex": "#C79A3B", "name": "黄巾土黄"},
+      {"hex": "#8A5A2B", "name": "赭石"},
+      {"hex": "#E8E1D0", "name": "符纸米白"},
+      {"hex": "#5B6670", "name": "冷铁灰"},
+      {"hex": "#8C8F8A", "name": "石青灰"},
+      {"hex": "#23282E", "name": "铁黑"},
+      {"hex": "#D4693B", "name": "低饱和残阳橙"},
+      {"hex": "#2A2340", "name": "深靛"},
+      {"hex": "#1B2233", "name": "夜蓝"},
+      {"hex": "#B9A7FF", "name": "雷紫白"},
+      {"hex": "#C0392B", "name": "警示红（保留信号色，未使用）"},
+      {"hex": "#F0C24B", "name": "机会金（保留信号色，未使用）"}
+    ]
+  },
+  "actors": [
+    {
+      "id": "player",
+      "name": "主角",
+      "role": "player_idle_stub",
+      "file": "actors/player_idle_48x144.png",
+      "size_px": [48, 144],
+      "mode": "RGBA8",
+      "format": "PNG，透明背景，硬边，无抗锯齿",
+      "anchor_px_from_top_left": [24, 144],
+      "anchor_normalized": [0.5, 1.0],
+      "anchor_description": "底边中心（脚底中心）",
+      "lowest_opaque_pixel_y": 143,
+      "bottom_opaque_x_range_px": [6, 41],
+      "opaque_bbox_px_xyxy": [2, 4, 45, 143],
+      "collision_stub_px": [48, 144],
+      "collision_note": "碰撞占位沿用 D11 的 48x144；本包不提供/不修改碰撞数据",
+      "facing": "right",
+      "pose": "idle 单帧静态",
+      "visual_cues": [
+        "冷铁灰短袍 + 米白披巾",
+        "顶髻 + 米白发带",
+        "直剑斜向下前方，刀尖不出画布",
+        "深色靴，脚底贴底边"
+      ],
+      "color_count": 7,
+      "colors_used": ["#23282E", "#3B322A", "#5B6670", "#8A5A2B", "#8C8F8A", "#C9A66B", "#E8E1D0"],
+      "bytes": 631,
+      "sha256": "00cbe44554d57eb1bc6b5d9065bc2d383d10657bd8cbba237328e9522227e5ad",
+      "not_included": ["walk", "attack", "hit", "death", "正式帧表", "碰撞盒数据"]
+    },
+    {
+      "id": "M01",
+      "name": "黄巾散兵",
+      "role": "enemy_m01_idle_stub",
+      "file": "actors/enemy_m01_sanbing_idle_48x96.png",
+      "size_px": [48, 96],
+      "mode": "RGBA8",
+      "format": "PNG，透明背景，硬边，无抗锯齿",
+      "anchor_px_from_top_left": [24, 96],
+      "anchor_normalized": [0.5, 1.0],
+      "anchor_description": "底边中心（脚底中心）",
+      "lowest_opaque_pixel_y": 95,
+      "bottom_opaque_x_range_px": [6, 41],
+      "opaque_bbox_px_xyxy": [6, 12, 45, 95],
+      "collision_stub_px": [48, 96],
+      "collision_note": "碰撞占位沿用 D11 的 48x96；本包不提供/不修改碰撞数据",
+      "facing": "right",
+      "pose": "idle 单帧静态",
+      "id_note": "M01 沿用 P0 v0.5 候选编号；最终 ID 以 02/01 冻结为准",
+      "visual_cues": [
+        "前倾三角躯干 + 黄巾回卷带端左出",
+        "赭石短衣 + 黄巾土黄腰带",
+        "右臂前举，短弧刀向前上方探出",
+        "深色裤靴，脚底贴底边"
+      ],
+      "color_count": 7,
+      "colors_used": ["#23282E", "#3B322A", "#8A5A2B", "#8C8F8A", "#C79A3B", "#C9A66B", "#E8E1D0"],
+      "bytes": 445,
+      "sha256": "87d7469e05031ddf2324864d568a0aa47b62c4030e548048bd7b387dc6b9fbeb",
+      "not_included": ["walk", "attack", "hit", "death", "正式帧表", "碰撞盒数据"]
+    },
+    {
+      "id": "S01",
+      "name": "黄巾盾卒",
+      "role": "enemy_s01_idle_stub",
+      "file": "actors/enemy_s01_dunzu_idle_48x96.png",
+      "size_px": [48, 96],
+      "mode": "RGBA8",
+      "format": "PNG，透明背景，硬边，无抗锯齿",
+      "anchor_px_from_top_left": [24, 96],
+      "anchor_normalized": [0.5, 1.0],
+      "anchor_description": "底边中心（脚底中心）",
+      "lowest_opaque_pixel_y": 95,
+      "bottom_opaque_x_range_px": [6, 25],
+      "opaque_bbox_px_xyxy": [2, 2, 45, 95],
+      "collision_stub_px": [48, 96],
+      "collision_note": "画布仍为 48x96；大盾正面视觉铺到接近右缘（不超出画布），碰撞占位仍为 D11 的 48x96。即使后续按 01/03 允许把盾牌视觉画得更宽，也不得由美术改碰撞；本包不输出独立碰撞数据。",
+      "facing": "right",
+      "pose": "idle 单帧静态",
+      "id_note": "S01 沿用 P0 v0.5 候选编号（盾卒）；最终 ID 以 02/01 冻结为准",
+      "visual_cues": [
+        "正面大型竖盾（冷铁边 + 赭石木面 + 黄铜盾心 + 铆钉）",
+        "头部与黄巾从左上方露出，低帽不与张角高冠竞争",
+        "短兵从盾上沿向右上探出",
+        "深色腿靴在盾左后方，盾底到 y=93、脚底贴 y=95"
+      ],
+      "color_count": 8,
+      "colors_used": ["#23282E", "#3B322A", "#5B6670", "#8A5A2B", "#8C8F8A", "#C79A3B", "#C9A66B", "#E8E1D0"],
+      "bytes": 461,
+      "sha256": "356b449a11a88c28b5aac7471150de0ab8128a0f8fe0e6bd4e817e4b4f4e3947",
+      "not_included": ["walk", "attack", "shield_block", "shield_bash", "guard_break", "death", "正式帧表", "碰撞盒数据"]
+    }
+  ],
+  "scene": {
+    "id": "1-1",
+    "name": "桃园村",
+    "purpose": "1920x1080 场景占位底图（三层，可替换）",
+    "canvas_px": [1920, 1080],
+    "ground_line_y_px": 920,
+    "ground_line_y_logic_grid": 460,
+    "ground_line_note": "地面顶线位于 y=920（画布左上为原点）；角色脚底锚点建议对齐 y=920。该线只是占位视觉基准，不是关卡碰撞/地形数据；y=920 以下 160px 为地面层，上方 y=0..920 为可活动视觉区（HUD 按 04 另排）。",
+    "suggested_layer_order_back_to_front": [
+      "scene/scene_1-1_far_1920x1080.png（不透明底）",
+      "scene/scene_1-1_mid_1920x1080.png（透明叠加）",
+      "scene/scene_1-1_near_1920x1080.png（透明地面/前景）",
+      "actors（脚底对齐 y=920；放在 near 之上以免稀疏草丛遮脚）"
+    ],
+    "layers": [
+      {
+        "order": 1,
+        "name": "far",
+        "file": "scene/scene_1-1_far_1920x1080.png",
+        "opaque": true,
+        "mode": "RGB8",
+        "suggested_parallax": 0.2,
+        "content": "冷灰到米白的春日天空、日轮、云、远鸟、冷铁灰远山、雾带、苔绿远丘",
+        "color_count": 6,
+        "colors_used": ["#5B6670", "#6B6B4A", "#8C8F8A", "#C9A66B", "#E8B4A0", "#E8E1D0"],
+        "bytes": 24039,
+        "sha256": "214428138ddda16d6b630be37e91e71c68abda36d17a89780d5073246e18ed94",
+        "note": "视差系数仅为建议，不是 03 冻结参数"
+      },
+      {
+        "order": 2,
+        "name": "mid",
+        "file": "scene/scene_1-1_mid_1920x1080.png",
+        "opaque": false,
+        "mode": "RGBA8",
+        "suggested_parallax": 0.55,
+        "content": "左右村舍/茅草屋顶、桃树与桃花、绿灌木、低木栅栏、屋舍薄烟；中部 x≈300..660 留空保证战斗可读",
+        "color_count": 7,
+        "colors_used": ["#3B322A", "#6B6B4A", "#8A5A2B", "#8C8F8A", "#C9A66B", "#E8B4A0", "#E8E1D0"],
+        "bytes": 32952,
+        "sha256": "bcf066c3c782d81ca926fd7f9426f27ed352e0a379d898c6841069820abb7fd2",
+        "note": "不包含可交互屋顶/横梁/平台最终稿；场景几何仍未冻结"
+      },
+      {
+        "order": 3,
+        "name": "near",
+        "file": "scene/scene_1-1_near_1920x1080.png",
+        "opaque": false,
+        "mode": "RGBA8",
+        "suggested_parallax": 1.0,
+        "content": "地面顶线 y=920、浅色土路、块石、土层、落花、稀疏草丛、底部左右前景草丛/芦苇",
+        "color_count": 8,
+        "colors_used": ["#3B322A", "#5B6670", "#6B6B4A", "#8A5A2B", "#8C8F8A", "#C9A66B", "#E8B4A0", "#E8E1D0"],
+        "bytes": 15710,
+        "sha256": "050604db997fdc1be38722985a478620cee7899a780ac6651b53901e6a7d48ee",
+        "note": "稀疏草丛从地面线向上最多约 10px，仅作装饰；不属于碰撞/地形数据"
+      }
+    ],
+    "composite_previews": [
+      {
+        "file": "_preview/1-1_stub_scene_composite_clean_preview_1920x1080.png",
+        "purpose": "far+mid+near 三层离线合成预览（无角色）",
+        "is_engine_asset": false,
+        "size_px": [1920, 1080],
+        "mode": "RGB8",
+        "color_count": 8,
+        "bytes": 46265,
+        "sha256": "6850e29dc81ee2f72bb802dd09484fa356f730024152bc7a189b081a7d26a851"
+      },
+      {
+        "file": "_preview/1-1_stub_scene_with_actors_preview_1920x1080.png",
+        "purpose": "三层 + 三张角色占位按脚底 y=920 离线摆放预览（玩家中心 x=660px、M01 中心 x=860px、S01 中心 x=1010px）；不是关卡摆位定稿，不是引擎截图",
+        "is_engine_asset": false,
+        "is_engine_screenshot": false,
+        "size_px": [1920, 1080],
+        "mode": "RGB8",
+        "color_count": 10,
+        "bytes": 48022,
+        "sha256": "dbd54338d4557c3d259a3be630d07da062f55f58856ac8c06e774a3ec1d664cd"
+      },
+      {
+        "file": "_preview/1-1_stub_actors_4x_preview.png",
+        "purpose": "三张角色占位的 4x 离线放大预览，含脚底锚点十字（#D4693B）与基线；仅评审用，非游戏资产",
+        "is_engine_asset": false,
+        "size_px": [720, 388],
+        "mode": "RGBA8",
+        "color_count": 10,
+        "bytes": 5295,
+        "sha256": "8274546585fa9ad5ab1a3007ccefd50d38077e4c792242740d44cac8887c4fe8"
+      }
+    ],
+    "not_included": [
+      "关卡碰撞/地形/平台/落点数据",
+      "屋顶、横梁、栈道、断墙等最终几何",
+      "镜头、视差、缩放倍率的冻结参数",
+      "20:9 与 16:9 实测截图",
+      "HUD、VFX、预警（另见 P0 评审包与后续派单）"
+    ]
+  },
+  "self_check_offline": {
+    "method": "08 用独立 PNG 解码器读回所有交付 PNG，核对尺寸、颜色类型、alpha 取值、不透明像素 RGB 唯一值、信号色像素数、不透明 bbox、最低脚底行；未在 Godot 中导入或运行",
+    "passed_offline": true,
+    "checks": [
+      "3 张角色 PNG 尺寸分别为 48x144（玩家）、48x96（M01 散兵）、48x96（S01 盾卒），RGBA，alpha 仅 0/255",
+      "3 张角色脚底最低不透明像素行：玩家 y=143、M01 y=95、S01 y=95；锚点 (24,高度) 落在底部不透明像素范围内",
+      "3 张场景层 PNG 均为 1920x1080；far 为不透明 RGB，mid/near 为 RGBA 且 alpha 仅 0/255",
+      "所有交付 PNG 颜色均来自 16 色候选母板；单独文件最多 10 色；all-PNG 并集 11 色；3 张角色+3 张场景层并集 10 色",
+      "保留信号色 #C0392B 与 #F0C24B 在所有交付 PNG 中像素数均为 0（含预览）",
+      "合规边界：未改旧 v0.4/v0.5/v0.5.1 文件；未改代码/关卡；未碰 lab/pixel05；未跑真机/商店/测试"
+    ],
+    "not_executed": [
+      "T1–T6 正式测试与记录",
+      "七角色 25% 正式盲测",
+      "Godot 引擎导入/实际场景截图（T6 未执行）",
+      "20:9 与 16:9 实际视口检查与重新锚定",
+      "性能、触控安全区、真机与商店验证"
+    ]
+  },
+  "rollback": {
+    "ledger_file": "08-美术/美术变更台账-v0.1.md",
+    "ledger_entry": "ART-C-001",
+    "ledger_pre_edit_sha256": "5343faed504a44b820a9fe1f4076941117523cf3b7e16589aad58fd0d3cbbfca",
+    "backup_dir": "D:/Codex-mod/双面世界/backups/2026-12-19-pre-art-c-001/",
+    "rollback_ids": ["A-R06", "R-025"],
+    "rollback_action": "删除 08-美术/1-1最小引擎占位图包-v0.1/ 并用备份还原 美术变更台账-v0.1.md；旧 P0 v0.4/v0.5/v0.5.1 文件未改动，无需还原",
+    "old_files_untouched": [
+      "第1章demo游戏风格锁定与优化裁定-v0.4.md",
+      "P0评审包-README.md 与 P0评审包-01..04 v0.4 HTML/PNG",
+      "P0评审包-v0.5-README.md 与 v0.5-01..04 HTML/PNG",
+      "P0评审包-v0.5.1-README.md 与 v0.5.1-02/03/05 HTML/PNG",
+      "第1章demo美术优化-P0-v0.5草案-v0.1.md"
+    ]
+  },
+  "pending_confirmation": [
+    "01/制作人：是否安排把本包接入实际 Godot 1-1 场景试跑，并指定接入层顺序、缩放倍率与视口（20:9 基准 / 16:9 复测）",
+    "01/制作人：接入后回传实际引擎内截图与消费反馈，作为后续 ART-C-xxx / T6 证据；未回传前不写 PASS、不锁最终风格",
+    "03/partner：确认占位角色与场景层在引擎中的导入设置（Filter / 缩放 / 是否 nearest）、脚底锚点使用方式、推荐层序 far->mid->near->actors 是否可采用",
+    "02/01：确认 S01 盾卒 ID/碰撞是否沿用 48x96 占位；美术不自行改碰撞或数值",
+    "03/04：确认 1-1 地面线 y=920 是否可作为占位阶段视觉基准，以及 20:9 安全区/HUD 是否会覆盖关键场景信息（本包不含 HUD）",
+    "04：确认 1-1 是否需要单独的 HUD 占位或后续由 04 提供权威界面临时图；本包未包含 HUD/VFX/图标"
+  ],
+  "next_expansion_order": [
+    {
+      "stage": "1-1 试跑闭环",
+      "content": "先用本包 3 张角色 + 3 层场景做实际引擎占位试跑；收集截图与可读性问题；只按 01 派单调整，另开版本号/ART-C-xxx，不覆盖本包"
+    },
+    {
+      "stage": "1-2 黄巾营寨",
+      "content": "待 03 几何/镜头与 01 派单：寨门、地刺栈道、力士等占位图；先做可替换占位参数，不先定屋顶/平台/栈道最终稿"
+    },
+    {
+      "stage": "1-3 巨鹿城道",
+      "content": "待几何与接口冻结后再做城道/屋顶缺口/钩镰手等占位；不在本包提前画"
+    },
+    {
+      "stage": "Boss 张角 P1/P2",
+      "content": "最后扩展；只做 P1/P2（不做 P3）；P2 雷甲按数值/防御状态处理，不新增专属造型/动画；力竭 2.0s 可踩头窗口需可读"
+    }
+  ]
+}
